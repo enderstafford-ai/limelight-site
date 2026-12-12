@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DMX Basics: Channels, Universes and Addresses | Limelight</title>
+<meta name="description" content="DMX512 explained simply: what a universe is, why values run 0 to 255, how channels and start addresses work, and what 16-bit fine channels are.">
+<link rel="canonical" href="https://limelight.show/dmx-basics/">
+<meta property="og:title" content="DMX Basics: Channels, Universes and Addresses | Limelight">
+<meta property="og:description" content="DMX512 explained simply: what a universe is, why values run 0 to 255, how channels and start addresses work, and what 16-bit fine channels are.">
+<meta property="og:url" content="https://limelight.show/dmx-basics/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://limelight.show/intro/img/hero.png">
+<meta property="og:image:width" content="1700">
+<meta property="og:image:height" content="1062">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="/wide.css">
+<link rel="stylesheet" href="/motion.css">
+<script src="/wide.js"></script>
+<script src="/motion.js" defer></script>
+<script src="/theme-chip.js"></script>
+<script src="/visits.js" defer></script>
+<style>@media (min-width:1000px){.teach_shots{grid-template-columns:repeat(4,1fr)}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://limelight.show/dmx-basics/#page",
+   "url": "https://limelight.show/dmx-basics/",
+   "name": "DMX Basics: Channels, Universes and Addresses | Limelight",
+   "description": "DMX512 explained simply: what a universe is, why values run 0 to 255, how channels and start addresses work, and what 16-bit fine channels are.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://limelight.show/#website"
+   },
+   "about": {
+    "@id": "https://limelight.show/#app"
+   },
+   "publisher": {
+    "@id": "https://limelight.show/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://limelight.show/dmx-basics/#faq",
+   "isPartOf": {
+    "@id": "https://limelight.show/dmx-basics/#page"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is DMX512?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A standard way for a lighting console to control lights. It sends a list of 512 numbers, called a universe, over and over, about 44 times a second. Each number is the setting for one control on one light."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do DMX values go from 0 to 255?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each channel is one byte, which is 8 bits, and 8 bits can hold 256 values: 0 to 255. Consoles often show intensity as 0 to 100 percent, but the number on the wire is still 0 to 255."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a DMX start address?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The first channel a light listens to. A light that uses 7 channels and has start address 1 uses channels 1 to 7, so the next light can start at 8."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a universe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One DMX line's worth of control: 512 channels. A bigger show uses more universes, usually sent over a network with sACN or Art-Net."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a 16-bit or fine channel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two channels used together for one control, to give 65,536 steps instead of 256. Moving lights use them for smooth pan and tilt."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="ft">
+<div class="wrap">
+<nav>
+  <span class="brand_row"><span class="brand"><a href="/">Limelight</a></span></span>
+  <span class="nav_right">
+    <span class="nav_links">
+      <a class="ll-btn" href="/learn">Limelight Learn</a>
+      <a class="ll-btn" href="/lab">Lighting</a>
+      <a class="ll-btn" href="/for-teachers">For teachers</a>
+    </span>
+    <span data-theme-chip></span>
+  </span>
+</nav>
+
+<header>
+  <p class="kicker">DMX basics</p>
+  <h1>DMX basics: channels, universes and addresses.</h1>
+  <p class="lede">DMX512 is the signal a lighting console sends to stage lights. It looks technical, but it is a list of 512 numbers. Here is how it works, with a worked example.</p>
+  <p class="cta"><a class="ll-btn ll-btn-lg is-on" href="/lab">Open Limelight &rarr;</a> <a class="ll-btn ll-btn-lg" href="/learn">Take the free course &rarr;</a></p>
+  <img class="wide_shot" src="/intro/img/hero.png" alt="Lights up on a 3D stage in Limelight, with the cue list and fixture controls around it." width="1700" height="1062" decoding="async">
+</header>
+
+<main>
+<section id="what">
+  <h2>What DMX is</h2>
+  <div class="grid">
+    <div class="card"><h3>A list of 512 numbers</h3><p>One universe is 512 channels. Each channel holds one number from 0 to 255. The console sends the whole list about 44 times a second.</p></div>
+    <div class="card"><h3>One channel, one control</h3><p>A channel might be the intensity of a light, or its red, its pan, or its gobo. A light uses as many channels as it has controls.</p></div>
+    <div class="card"><h3>Why 0 to 255?</h3><p>One channel is one byte, which is 8 bits, and 8 bits make 256 values. So 0 is off and 255 is full. 50 percent is about 128.</p></div>
+    <div class="card"><h3>Why 512?</h3><p>Sending all 512 takes about 1/44 of a second. More channels in one line would mean slower updates and choppy fades. When you need more, you add another universe.</p></div>
+  </div>
+</section>
+
+<section id="address">
+  <h2>Channels per fixture and start addresses</h2>
+  <p class="lede">Every light has a <strong>start address</strong>: the first channel it listens to. It then uses the next few channels too, as many as its mode needs. A simple LED light might use 4 channels (intensity, red, green, blue). A moving head can use 14 or more. Many lights offer several modes, so check the manual for how many channels yours uses.</p>
+  <div class="grid">
+    <div class="card"><h3>Light A: 4-channel LED par, address 1</h3><p>Uses channels 1 to 4. Channel 1 is intensity, 2 is red, 3 is green, 4 is blue.</p></div>
+    <div class="card"><h3>Light B: 4-channel LED par, address 5</h3><p>Uses channels 5 to 8. It starts right after light A ends.</p></div>
+    <div class="card"><h3>Light C: 14-channel moving head, address 9</h3><p>Uses channels 9 to 22. The next free address is 23.</p></div>
+    <div class="card"><h3>The rule</h3><p>Two lights must not overlap. If light A is at 1 and uses 14 channels, light B starts at 15 or later.</p></div>
+  </div>
+  <p class="lede">How many fit? A universe holds 128 four-channel lights (4 x 128 = 512), or 36 fourteen-channel moving heads (14 x 36 = 504).</p>
+</section>
+
+<section id="patch">
+  <h2>Channel, address and patch</h2>
+  <p class="lede">These three words get mixed up. The <strong>address</strong> is a setting on the light. The <strong>channel</strong> is the number you type on the console, like channel 12. The <strong>patch</strong> is the list that joins them: "channel 12 is the light at address 57." If a light dies and a new one goes up, give the new light the same address and nothing on the console changes.</p>
+</section>
+
+<section id="bits">
+  <h2>16-bit and fine channels</h2>
+  <p class="lede">256 steps is fine for most things, but not for a moving head turning slowly, where each step is a jump you can see. So pan and tilt often use two channels: a <strong>coarse</strong> channel and a <strong>fine</strong> channel. Together they make one 16-bit number from 0 to 65,535.</p>
+  <div class="grid">
+    <div class="card"><h3>How to split a number</h3><p>Coarse is the number divided by 256, rounded down. Fine is what is left over.</p></div>
+    <div class="card"><h3>Example: 40,000</h3><p>40,000 divided by 256 is 156, with 64 left over. So coarse is 156 and fine is 64.</p></div>
+    <div class="card"><h3>Example: halfway</h3><p>Halfway is 32,768. Coarse is 128 and fine is 0.</p></div>
+  </div>
+</section>
+
+<section id="try">
+  <h2>Try it in Limelight</h2>
+  <p class="lede">Limelight has fixtures with real channel layouts, and Add Light picks free addresses for you, so you can see a patch take shape. The lesson Power, data and the patch in <a href="/learn">Limelight Learn</a> goes through this with practice screens, and the course glossary explains each term. Or <a href="/lab">open the tool</a> and add a few lights. Limelight shows intensity in percent, and RGB values as 0 to 255, like the DMX value. Ready to cue? See <a href="/free-lighting-console/">the free lighting console</a>.</p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <div class="grid">
+    <div class="card"><h3>What is DMX512?</h3><p>A standard way for a lighting console to control lights. It sends a list of 512 numbers, called a universe, over and over, about 44 times a second. Each number is the setting for one control on one light.</p></div>
+    <div class="card"><h3>Why do DMX values go from 0 to 255?</h3><p>Each channel is one byte, which is 8 bits, and 8 bits can hold 256 values: 0 to 255. Consoles often show intensity as 0 to 100 percent, but the number on the wire is still 0 to 255.</p></div>
+    <div class="card"><h3>What is a DMX start address?</h3><p>The first channel a light listens to. A light that uses 7 channels and has start address 1 uses channels 1 to 7, so the next light can start at 8.</p></div>
+    <div class="card"><h3>What is a universe?</h3><p>One DMX line's worth of control: 512 channels. A bigger show uses more universes, usually sent over a network with sACN or Art-Net.</p></div>
+    <div class="card"><h3>What is a 16-bit or fine channel?</h3><p>Two channels used together for one control, to give 65,536 steps instead of 256. Moving lights use them for smooth pan and tilt.</p></div>
+  </div>
+</section>
+
+<section id="more">
+  <h2>More guides</h2>
+  <div class="grid">
+    <div class="card"><h3><a href="/learn-stage-lighting/">Learn stage lighting</a></h3><p>A path to learn stage lighting on a computer.</p></div>
+    <div class="card"><h3><a href="/free-lighting-console/">Free lighting console</a></h3><p>Type levels, record cues, press GO, in a browser.</p></div>
+    <div class="card"><h3><a href="/lighting-visualizer/">Lighting visualizer</a></h3><p>A 3D stage with beams in haze.</p></div>
+    <div class="card"><h3><a href="/theater-lighting-practice/">Theater lighting practice</a></h3><p>Cue a play with an Eos-style command line.</p></div>
+    <div class="card"><h3><a href="/for-teachers/">For teachers</a></h3><p>What a class practices, what it needs, and the questions teachers ask.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="guides">Guides: <a href="/learn-stage-lighting/">Learn stage lighting</a> &middot; <a href="/free-lighting-console/">Free lighting console</a> &middot; <a href="/lighting-visualizer/">Lighting visualizer</a> &middot; <a href="/dmx-basics/">DMX basics</a> &middot; <a href="/theater-lighting-practice/">Theater lighting practice</a></p>
+  <p><a href="/">Limelight</a> &middot; <a href="/lab">Open the tool</a> &middot; <a href="/for-teachers/">For teachers</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/legal/">Terms, privacy and credits</a></p>
+</footer>
+</div>
+</body>
+</html>

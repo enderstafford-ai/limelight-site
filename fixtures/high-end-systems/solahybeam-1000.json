@@ -1,0 +1,193 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SolaHyBeam 1000",
+  "categories": ["Moving Head"],
+  "meta": {
+    "authors": ["From the HES protocol v1.4"],
+    "createDate": "2026-10-06",
+    "lastModifyDate": "2026-10-06"
+  },
+  "comment": "Written from High End Systems' SolaHyBeam 1000 DMX Control Protocol v1.4 and user guide. One mode, 32 channels, as patched on ACMA's Eos (SolaHyBeam 1000, 11/1-32 and 11/33-64). CMY and CTO run BACKWARDS on this light: 0 is full color, 255 is open (white).",
+  "links": {
+    "manual": [
+      "https://media.musson.com/mti/docs/s/o/solahybeam1000_protocol_v1.4.pdf",
+      "https://www.fullcompass.com/common/files/30804-HighEndSystemsSolaHybeam1000UserGuide.pdf"
+    ],
+    "productPage": ["https://www.etcconnect.com/workarea/DownloadAsset.aspx?id=10737504093"]
+  },
+  "physical": {
+    "power": 440,
+    "DMXconnector": "5-pin",
+    "bulb": { "type": "White LED engine", "colorTemperature": 7000 },
+    "lens": { "name": "Zoom", "degreesMinMax": [7, 50] }
+  },
+  "wheels": {
+    "Color Wheel": {
+      "slots": [
+        { "type": "Open" },
+        { "type": "Color", "name": "Red", "colors": ["#ff0000"] },
+        { "type": "Color", "name": "Blue", "colors": ["#0000ff"] },
+        { "type": "Color", "name": "Green", "colors": ["#00ff00"] },
+        { "type": "Color", "name": "Yellow", "colors": ["#ffff00"] },
+        { "type": "Color", "name": "Orange", "colors": ["#ff8000"] },
+        { "type": "Color", "name": "Magenta", "colors": ["#ff00ff"] },
+        { "type": "Color", "name": "Dark Blue", "colors": ["#00008b"] }
+      ]
+    },
+    "Gobo Wheel": {
+      "slots": [
+        { "type": "Open" },
+        { "type": "Gobo", "name": "Spokes" },
+        { "type": "Gobo", "name": "Dots" },
+        { "type": "Gobo", "name": "Perfora" },
+        { "type": "Gobo", "name": "Monovekto" },
+        { "type": "Gobo", "name": "Bars" },
+        { "type": "Gobo", "name": "Psych" }
+      ]
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": ["Pan fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Pan", "angleStart": "0deg", "angleEnd": "540deg" }
+    },
+    "Tilt": {
+      "fineChannelAliases": ["Tilt fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Tilt", "angleStart": "0deg", "angleEnd": "265deg" }
+    },
+    "Color Mix Function": {
+      "capabilities": [
+        { "dmxRange": [0, 31], "type": "NoFunction", "comment": "Pure mix" },
+        { "dmxRange": [32, 47], "type": "Effect", "effectName": "Color mix cycle" },
+        { "dmxRange": [48, 63], "type": "Effect", "effectName": "Color mix random" },
+        { "dmxRange": [64, 255], "type": "NoFunction", "comment": "Reserved" }
+      ]
+    },
+    "Cyan": {
+      "defaultValue": 255,
+      "capability": { "type": "ColorIntensity", "color": "Cyan", "brightnessStart": "100%", "brightnessEnd": "0%", "comment": "0 = full cyan, 255 = open" }
+    },
+    "Magenta": {
+      "defaultValue": 255,
+      "capability": { "type": "ColorIntensity", "color": "Magenta", "brightnessStart": "100%", "brightnessEnd": "0%", "comment": "0 = full magenta, 255 = open" }
+    },
+    "Yellow": {
+      "defaultValue": 255,
+      "capability": { "type": "ColorIntensity", "color": "Yellow", "brightnessStart": "100%", "brightnessEnd": "0%", "comment": "0 = full yellow, 255 = open" }
+    },
+    "CTO": {
+      "defaultValue": 255,
+      "capability": { "type": "ColorTemperature", "colorTemperatureStart": "3200K", "colorTemperatureEnd": "7000K", "comment": "0 = full CTO, 255 = open" }
+    },
+    "Color Wheel Function": {
+      "capabilities": [
+        { "dmxRange": [0, 15], "type": "NoFunction", "comment": "Indexed" },
+        { "dmxRange": [16, 95], "type": "Effect", "effectName": "Spin / continuous / scan / random" },
+        { "dmxRange": [96, 255], "type": "NoFunction", "comment": "Reserved" }
+      ]
+    },
+    "Color Wheel": {
+      "capabilities": [
+        { "dmxRange": [0, 14], "type": "WheelSlot", "slotNumber": 1 },
+        { "dmxRange": [15, 29], "type": "WheelSlot", "slotNumber": 1.5 },
+        { "dmxRange": [30, 44], "type": "WheelSlot", "slotNumber": 2 },
+        { "dmxRange": [45, 59], "type": "WheelSlot", "slotNumber": 2.5 },
+        { "dmxRange": [60, 74], "type": "WheelSlot", "slotNumber": 3 },
+        { "dmxRange": [75, 89], "type": "WheelSlot", "slotNumber": 3.5 },
+        { "dmxRange": [90, 104], "type": "WheelSlot", "slotNumber": 4 },
+        { "dmxRange": [105, 119], "type": "WheelSlot", "slotNumber": 4.5 },
+        { "dmxRange": [120, 134], "type": "WheelSlot", "slotNumber": 5 },
+        { "dmxRange": [135, 149], "type": "WheelSlot", "slotNumber": 5.5 },
+        { "dmxRange": [150, 164], "type": "WheelSlot", "slotNumber": 6 },
+        { "dmxRange": [165, 179], "type": "WheelSlot", "slotNumber": 6.5 },
+        { "dmxRange": [180, 194], "type": "WheelSlot", "slotNumber": 7 },
+        { "dmxRange": [195, 209], "type": "WheelSlot", "slotNumber": 7.5 },
+        { "dmxRange": [210, 224], "type": "WheelSlot", "slotNumber": 8 },
+        { "dmxRange": [225, 239], "type": "WheelSlot", "slotNumber": 8.5 },
+        { "dmxRange": [240, 255], "type": "WheelSlot", "slotNumber": 1 }
+      ]
+    },
+    "Gobo Function": {
+      "capabilities": [
+        { "dmxRange": [0, 15], "type": "NoFunction", "comment": "Indexed" },
+        { "dmxRange": [16, 79], "type": "Effect", "effectName": "Wheel spin / scan / random" },
+        { "dmxRange": [80, 255], "type": "NoFunction", "comment": "Reserved" }
+      ]
+    },
+    "Gobo Wheel": {
+      "capabilities": [
+        { "dmxRange": [0, 31], "type": "WheelSlot", "slotNumber": 1 },
+        { "dmxRange": [32, 63], "type": "WheelSlot", "slotNumber": 2 },
+        { "dmxRange": [64, 95], "type": "WheelSlot", "slotNumber": 3 },
+        { "dmxRange": [96, 127], "type": "WheelSlot", "slotNumber": 4 },
+        { "dmxRange": [128, 159], "type": "WheelSlot", "slotNumber": 5 },
+        { "dmxRange": [160, 191], "type": "WheelSlot", "slotNumber": 6 },
+        { "dmxRange": [192, 223], "type": "WheelSlot", "slotNumber": 7 },
+        { "dmxRange": [224, 255], "type": "WheelSlot", "slotNumber": 1 }
+      ]
+    },
+    "Gobo Rotate Function": {
+      "capabilities": [
+        { "dmxRange": [0, 15], "type": "NoFunction", "comment": "Indexed" },
+        { "dmxRange": [16, 79], "type": "Effect", "effectName": "Rotate / strobe rotate" },
+        { "dmxRange": [80, 255], "type": "NoFunction", "comment": "Reserved" }
+      ]
+    },
+    "Gobo Rotate": {
+      "fineChannelAliases": ["Gobo Rotate fine"],
+      "capability": { "type": "WheelSlotRotation", "wheel": "Gobo Wheel", "angleStart": "0deg", "angleEnd": "360deg" }
+    },
+    "Frost 1": { "capability": { "type": "Frost", "frostIntensityStart": "0%", "frostIntensityEnd": "100%", "comment": "Light frost" } },
+    "Frost 2": { "capability": { "type": "Frost", "frostIntensityStart": "0%", "frostIntensityEnd": "100%", "comment": "Heavy frost" } },
+    "Focus": {
+      "fineChannelAliases": ["Focus fine"],
+      "capability": { "type": "Focus", "distanceStart": "near", "distanceEnd": "far" }
+    },
+    "Zoom": {
+      "fineChannelAliases": ["Zoom fine"],
+      "capability": { "type": "Zoom", "angleStart": "7deg", "angleEnd": "50deg" }
+    },
+    "Iris": { "capability": { "type": "Iris", "openPercentStart": "closed", "openPercentEnd": "open" } },
+    "Shutter Function": {
+      "capabilities": [
+        { "dmxRange": [0, 31], "type": "NoFunction", "comment": "Normal" },
+        { "dmxRange": [32, 95], "type": "Effect", "effectName": "Random / synchronous random strobe" },
+        { "dmxRange": [96, 255], "type": "NoFunction", "comment": "Reserved" }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        { "dmxRange": [0, 23], "type": "ShutterStrobe", "shutterEffect": "Closed" },
+        { "dmxRange": [24, 229], "type": "ShutterStrobe", "shutterEffect": "Strobe", "speedStart": "slow", "speedEnd": "fast" },
+        { "dmxRange": [230, 255], "type": "ShutterStrobe", "shutterEffect": "Open" }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": ["Dimmer fine"],
+      "capability": { "type": "Intensity" }
+    },
+    "Dim Macro": { "capability": { "type": "Effect", "effectName": "Dimmer macro" } },
+    "Dim Macro Speed": { "capability": { "type": "EffectSpeed", "speedStart": "slow", "speedEnd": "fast" } },
+    "Dim Macro Crossfade": { "capability": { "type": "Effect", "effectName": "Dimmer macro crossfade" } },
+    "Move Speed": { "capability": { "type": "PanTiltSpeed", "speedStart": "fast", "speedEnd": "slow" } },
+    "Control": { "capability": { "type": "Maintenance", "comment": "Lamp, reset and display functions" } }
+  },
+  "modes": [
+    {
+      "name": "Standard",
+      "shortName": "32ch",
+      "channels": [
+        "Pan", "Pan fine", "Tilt", "Tilt fine",
+        "Color Mix Function", "Cyan", "Magenta", "Yellow", "CTO",
+        "Color Wheel Function", "Color Wheel",
+        "Gobo Function", "Gobo Wheel", "Gobo Rotate Function", "Gobo Rotate", "Gobo Rotate fine",
+        "Frost 1", "Frost 2", "Focus", "Focus fine", "Zoom", "Zoom fine", "Iris",
+        "Shutter Function", "Shutter", "Dimmer", "Dimmer fine",
+        "Dim Macro", "Dim Macro Speed", "Dim Macro Crossfade", "Move Speed", "Control"
+      ]
+    }
+  ]
+}

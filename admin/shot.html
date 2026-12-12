@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Limelight picture viewer</title>
+<script src="/theme-boot.js"></script>
+<link rel="stylesheet" href="/site.css">
+
+<style>
+  body { font-family: roboto-regular, Roboto, sans-serif; }
+  .sv_wrap { max-width: 900px; margin: 0 auto; padding: 32px 20px 80px; box-sizing: border-box; }
+  .sv_wrap h1 { font-size: 20px; margin: 0 0 12px; }
+  .sv_row { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+  .sv_row input { flex: 1 1 260px; font: inherit; padding: 9px 10px; border-radius: 8px; box-sizing: border-box;
+    border: 1px solid rgba(127,127,127,0.45); background: transparent; color: inherit; }
+  .sv_msg { min-height: 1.4em; margin: 6px 0 12px; font-size: 14px; }
+  .sv_msg.is-err { color: #d9534f; }
+  .sv_img { max-width: 100%; height: auto; border: 1px solid rgba(127,127,127,0.3); border-radius: 8px; display: block; }
+</style>
+</head>
+<body>
+<main class="sv_wrap">
+  <h1>Picture viewer</h1>
+  <form id="sv_form" autocomplete="off">
+    <div class="sv_row">
+      <input id="sv_key" type="password" placeholder="Admin key" aria-label="Admin key" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="sv_row">
+      <input id="sv_id" type="text" placeholder="Picture name or link" aria-label="Picture name or link" autocomplete="off" spellcheck="false">
+      <button type="submit" class="ll-btn is-on">Show picture</button>
+    </div>
+  </form>
+  <p id="sv_msg" class="sv_msg" role="status"></p>
+  <img id="sv_img" class="sv_img" alt="The picture sent with a report" hidden>
+</main>
+<script src="/admin/shot.js"></script>
+</body>
+</html>

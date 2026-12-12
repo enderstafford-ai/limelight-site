@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Limelight Sound: Free Sound Cue Player for Theater</title>
+<meta name="description" content="Run the sound for a play in your browser: audio cues, fades, groups, GO and panic. Free, no account, nothing to install. A teaching tool from Limelight.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/sound/sound.css">
+<link rel="stylesheet" href="/loading-bar.css">
+<script src="/loading-bar.js"></script>
+<link rel="stylesheet" href="/ll-arrow.css">
+<style>
+.ll-sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+  
+  .snd_boot_load{display:none;position:relative;z-index:1000}
+  body.is-booting .snd_boot_load{display:block}
+</style>
+<script src="/theme-chip.js"></script>
+<script src="/width-gate.js"></script>
+<script src="/save-guard.js"></script>
+<script src="/visits.js" defer></script>
+<script type="module" src="/sound/notice.js"></script>
+</head>
+<body class="snd is-booting">
+<h1 class="ll-sr-only">Limelight Sound</h1>
+<div class="snd_boot_load" aria-hidden="true">
+  <p class="ll-loadbar-label">Loading Limelight Sound…</p>
+  <div class="ll-loadbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="snd_app" id="app">
+  
+  <header class="snd_bar">
+    <a class="snd_cell snd_home snd_help_chip" href="/" aria-label="Home" style="border-left:0;border-right:1px solid var(--primary-dark);text-decoration:none;cursor:pointer" title="Home: back to the Limelight home page. If you have unsaved changes, it asks first."><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="fill:var(--secondary-lighter)"><path d="M12 2 1 11.6v2.2h4V21h14v-7.2h4v-2.2z"/></svg></a>
+    <nav class="snd_menus" id="menus" aria-label="Menus"></nav>
+    <div class="snd_title" id="wsTitle" title="The workspace and its cue list. Double-click to rename the workspace. The * means there are changes you have not saved yet.">
+      <span class="snd_title_dirty" id="dirty" title="Unsaved changes" hidden>*</span>
+      <span class="snd_title_text" id="wsName">Untitled Workspace</span>
+      <span class="snd_title_list">&#8212; Main Cue List</span>
+    </div>
+    <span class="snd_bar_spacer"></span>
+    <div class="snd_cell snd_link" id="linkCell" role="status" aria-live="polite"><h3 id="linkText">Limelight Lab: not open</h3><span class="snd_link_dot" aria-hidden="true"></span></div>
+    <div class="snd_cell snd_hh_cell"><button class="ll-btn snd_hoverhelp" id="btnHoverHelp" type="button" aria-pressed="false" data-help="Hover help: point at anything for a quick tip.
+Click to turn the tips on or off. This browser remembers."><svg class="snd_hh_ic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245.334 245.334" aria-hidden="true"><path fill-rule="evenodd" d="M0 122.667a122.667 122.667 0 1 0 245.33 0a122.667 122.667 0 1 0 -245.33 0ZM31.17 122.667a91.5 91.5 0 1 0 183 0a91.5 91.5 0 1 0 -183 0Z"/><rect x="107.58" y="109.08" width="30" height="79"/><rect x="107.58" y="57.08" width="30" height="29"/></svg>Hover help</button></div>
+    <span data-theme-chip></span>
+    <button class="snd_cell snd_help_chip" id="btnHelp" type="button" title="Help and every keyboard shortcut"><h3>?</h3></button>
+  </header>
+
+  <div class="snd_upper">
+    <div class="snd_main">
+    
+    <section class="snd_deck" id="deck" aria-label="GO">
+      <div class="snd_deck_top">
+        <button class="snd_go" id="go" type="button" title="GO (Space): fire the cue standing by"><span>GO</span></button>
+        <div class="snd_standby">
+          <div class="snd_sb" id="standbyName" title="Standing by: the cue the next GO fires"></div>
+          <textarea class="snd_sb_notes" id="standbyNotes" rows="2" aria-label="Notes for the cue standing by" maxlength="5000"></textarea>
+        </div>
+      </div>
+      <div class="snd_deck_tools">
+        <div class="snd_loadbar" id="loadbar" hidden></div>
+        <div class="snd_toolbar" id="toolbar" role="toolbar" aria-label="New cue"></div>
+      </div>
+    </section>
+
+    <div class="snd_split" id="deckSeam" role="separator" aria-orientation="horizontal" title="Drag to make the notes box taller or shorter (double-click: back to normal)"></div>
+
+    <div class="snd_work">
+      <aside class="snd_toolbox" id="toolbox" aria-label="Toolbox" hidden></aside>
+      <section class="snd_list" aria-label="Cue list">
+        <div class="snd_list_head" role="row">
+          <span class="c c_status"></span>
+          <span class="c c_type"></span>
+          <span class="c c_num">Number</span>
+          <span class="c c_name">Name</span>
+          <span class="c c_target">Target</span>
+          <button class="c c_pre c_time snd_head_btn" id="h_pre" type="button" title="Click: show time left or time gone while running">Pre-Wait<svg class="ic snd_head_chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="c c_action c_time snd_head_btn" id="h_action" type="button" title="Click: show time left or time gone while running">Duration<svg class="ic snd_head_chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="c c_post c_time snd_head_btn" id="h_post" type="button" title="Click: show time left or time gone while running">Post-Wait<svg class="ic snd_head_chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="c c_cont" title="Continue"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a2.6 2.6 0 1 1 0 5.2 2.6 2.6 0 0 1 0-5.2z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8.7v11M8.6 16.3l3.4 3.4 3.4-3.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <div class="snd_rows" id="rows" role="grid" aria-label="Cues"></div>
+      </section>
+
+    </div>
+    </div>
+    
+    <div class="snd_side_seam" id="sideSeam" title="Drag to resize" hidden></div>
+    <aside class="snd_side" id="side" aria-label="Lists and Active Cues" hidden>
+      <div class="snd_transport">
+        <button class="snd_tp_btn" id="btnResetAll" type="button" title="Reset All: stop everything at once and stand by on the first cue" aria-label="Reset All"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 5.5v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.5 8.6 12l9.9 6.5z" fill="currentColor"/></svg></button>
+        <button class="snd_tp_btn" id="btnPauseAll" type="button" title="Pause All ([)" aria-label="Pause All"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z" fill="currentColor"/></svg></button>
+        <button class="snd_tp_btn" id="btnResumeAll" type="button" title="Resume All (])" aria-label="Resume All"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19.5 12 7 19.5z" fill="currentColor"/></svg></button>
+        <button class="snd_tp_btn snd_panic" id="btnPanic" type="button" title="Panic All: fade out everything, then stop (Esc). Twice: stop at once." aria-label="Panic All"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z" fill="currentColor"/><path d="M4.4 6.2C10.5 6.2 12 17.8 19.6 17.8" fill="none" style="stroke:var(--snd-tp-cell)" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="snd_side_tabs" role="tablist">
+        <button class="snd_side_tab" id="sideTabLists" type="button" role="tab" data-side="lists"><span id="listCount">1</span> Cue List</button>
+        <button class="snd_side_tab" id="sideTabActive" type="button" role="tab" data-side="active"><span id="activeCount">0</span> Active Cues</button>
+      </div>
+      <div class="snd_side_pane" id="sideLists" role="tabpanel" aria-labelledby="sideTabLists">
+        <div class="snd_lists" id="listsList"></div>
+        <div class="snd_lists_foot">
+          <button class="snd_lists_btn is-na" id="btnNewList" type="button" aria-disabled="true" title="New List: not available in the browser. A workspace here has one cue list.">New List</button>
+          <button class="snd_lists_btn is-na" id="btnNewCart" type="button" aria-disabled="true" title="New Cart: not available in the browser.">New Cart</button>
+          <button class="snd_lists_btn is-na" id="btnListWindow" type="button" aria-disabled="true" title="Open in New Window: not available in the browser.">Open in New Window</button>
+        </div>
+      </div>
+      <div class="snd_side_pane" id="sideActive" role="tabpanel" aria-labelledby="sideTabActive">
+        <div class="snd_act_list" id="activeList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="snd_insp_wrap" id="inspWrap">
+    <div class="snd_resize" id="resize" title="Drag to resize the inspector"></div>
+    <section class="snd_insp" id="insp" aria-label="Inspector"></section>
+  </div>
+
+  <footer class="snd_foot">
+    <div class="snd_mode" role="group" aria-label="Edit or show mode">
+      <button class="snd_seg" id="modeEdit" type="button" title="Edit mode: build and change cues">Edit</button>
+      <button class="snd_seg" id="modeShow" type="button" title="Show mode: editing locked, GO and panic still work">Show</button>
+    </div>
+    <button class="snd_foot_btn" id="tglToolbox" type="button" title="Show or hide the Toolbox"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v14h-17z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 5.5h4v13H4z" fill="currentColor"/></svg></button>
+    <button class="snd_foot_btn" id="tglTools" type="button" title="Show or hide the GO button, standby display and toolbar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v14h-17z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 5.5h16v4H4z" fill="currentColor"/></svg></button>
+    <span class="snd_foot_mid"><span class="snd_foot_count" id="cueCount">0 cues in 1 list</span><span class="snd_status" id="statusText" role="status" aria-live="polite"></span></span>
+    <button class="snd_foot_btn snd_warn" id="warnBtn" type="button" title="Warnings: cues that can't play" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 21.5 20h-19z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5M12 16.8v.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>0</span></button>
+    <button class="snd_foot_btn" id="tglInsp" type="button" title="Show or hide the inspector"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v14h-17z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 14.5h16v4H4z" fill="currentColor"/></svg></button>
+    <button class="snd_foot_btn" id="tglSide" type="button" title="Show or hide Lists and Active Cues"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v14h-17z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 5.5h4v13h-4z" fill="currentColor"/></svg></button>
+    <button class="snd_foot_btn" id="btnSettings" type="button" title="Workspace Settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.23 9.65L21.77 9.86L21.77 14.14L19.23 14.35A7.6 7.6 0 0 1 18.77 15.45L20.42 17.39L17.39 20.42L15.45 18.77A7.6 7.6 0 0 1 14.35 19.23L14.14 21.77L9.86 21.77L9.65 19.23A7.6 7.6 0 0 1 8.55 18.77L6.61 20.42L3.58 17.39L5.23 15.45A7.6 7.6 0 0 1 4.77 14.35L2.23 14.14L2.23 9.86L4.77 9.65A7.6 7.6 0 0 1 5.23 8.55L3.58 6.61L6.61 3.58L8.55 5.23A7.6 7.6 0 0 1 9.65 4.77L9.86 2.23L14.14 2.23L14.35 4.77A7.6 7.6 0 0 1 15.45 5.23L17.39 3.58L20.42 6.61L18.77 8.55A7.6 7.6 0 0 1 19.23 9.65Z M15.2 12A3.2 3.2 0 1 0 8.8 12A3.2 3.2 0 1 0 15.2 12Z" fill="currentColor" fill-rule="evenodd"/></svg></button>
+  </footer>
+</div>
+<noscript><p class="snd_noscript">Limelight Sound needs JavaScript turned on.</p></noscript>
+<script type="module" src="/sound/notice.js"></script>
+<script type="module" src="/sound/app.js"></script>
+
+<script src="/review/drawer.js" defer></script>
+</body>
+</html>

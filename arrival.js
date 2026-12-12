@@ -1,0 +1,1 @@
+(function(){try{var t=document.referrer||"";if(!t||new URL(t).host===window.location.host||window.localStorage.getItem("LIGHTLAB_ARRIVED_FROM"))return;window.localStorage.setItem("LIGHTLAB_ARRIVED_FROM",t)}catch{}})();

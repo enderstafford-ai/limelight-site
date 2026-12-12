@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Limelight admin</title>
+<script src="/theme-boot.js"></script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/wide.css">
+<script src="/theme-chip.js"></script>
+
+<style>
+  body { font-family: roboto-regular, Roboto, sans-serif; }
+  .ad_wrap { max-width: 1180px; margin: 0 auto; padding: 24px 20px 80px; box-sizing: border-box; }
+  h1.ad_title { font: 300 28px/1.2 roboto-regular, Roboto, sans-serif; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; }
+  .ad_sub { opacity: .75; margin: 0 0 18px; }
+  .ad_tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+  .ad_tabs button.is-on { outline: 2px solid var(--accent-sea-green, #4dbe7a); }
+  .ad_find { width: 100%; max-width: 420px; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 8px;
+    border: 1px solid rgba(127,127,127,0.45); background: transparent; color: inherit; margin: 0 0 16px; }
+  .ad_grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+  .ad_card { border: 1px solid rgba(127,127,127,0.28); border-radius: 10px; padding: 14px 16px; overflow-wrap: anywhere; }
+  .ad_card h3 { margin: 0 0 4px; font-size: 16px; }
+  .ad_card .ad_when { margin: 0 0 8px; font-size: 13px; opacity: .7; }
+  .ad_card pre { white-space: pre-wrap; font: 14px/1.5 roboto-regular, Roboto, sans-serif; margin: 0 0 10px; }
+  .ad_row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .ad_done { font-size: 13px; color: var(--accent-sea-green, #4dbe7a); }
+  table.ad_urls { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.ad_urls td, table.ad_urls th { text-align: left; padding: 7px 8px; border-bottom: 1px solid rgba(127,127,127,0.2); vertical-align: top; }
+  table.ad_urls th { font-weight: 600; opacity: .8; }
+  table.ad_urls td:first-child { white-space: nowrap; }
+  .ad_group { margin: 22px 0 6px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+  
+  .ad_home { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 14px; text-decoration: none; }
+  
+  .ad_top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 0 0 14px; }
+  .ad_top .ad_home { margin: 0; font: inherit; cursor: pointer; }
+  .ad_home svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<style>
+  
+  html,body{min-height:100%}
+  .corner{position:absolute;top:14px;right:16px;z-index:2}
+  .ad_door{min-height:100vh;min-height:100dvh;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;text-align:center;padding:48px 20px 28px}
+  .ad_kicker{font:600 12px/1 roboto-medium,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--secondary-light-alt);margin-bottom:14px}
+  .ad_word{margin:0;font:700 min(13vw,120px)/1 roboto-bold,roboto-medium,sans-serif;letter-spacing:.055em;text-transform:uppercase;white-space:nowrap;
+    color:var(--ink-strong,#fff);text-shadow:0 0 42px rgba(255,255,255,.35),0 0 110px rgba(226,176,74,.30)}
+  :root[data-theme="light"] .ad_word{color:#0B1310;text-shadow:0 0 42px rgba(226,176,74,.45)}
+  .ad_line{margin:16px 0 0;font:400 19px/1.45 roboto-regular,sans-serif;color:var(--secondary-lighter)}
+  .ad_home_big{display:flex;align-items:center;justify-content:center;gap:14px;width:min(560px,100%);min-height:84px;margin:34px auto 0;
+    box-sizing:border-box;font-size:24px;text-decoration:none;border-radius:14px}
+  .ad_home_big svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .ad_more{display:flex;gap:12px;justify-content:center;width:min(560px,100%);margin:12px auto 0}
+  .ad_more a{flex:1 1 0;min-height:52px;font-size:16px;display:flex;align-items:center;justify-content:center;text-decoration:none;border-radius:12px}
+  .ad_crew{margin-top:auto;padding-top:48px;display:flex;flex-direction:column;align-items:center;gap:6px}
+  .ad_crew label{font:600 10.5px/1 roboto-medium,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--secondary-light-alt)}
+  .ad_crew form{display:flex;gap:6px}
+  .ad_crew input{width:180px;font:14px roboto-regular,sans-serif;padding:7px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);
+    background:transparent;color:inherit}
+  .ad_crew button{min-height:34px}
+  .ad_crew .ad_err{min-height:1.2em;margin:0;font-size:13px;color:#d9534f}
+</style>
+<div class="ad_gate_wrap" id="gate">
+  <div class="corner"><span data-theme-chip></span></div>
+  <main class="ad_door">
+    <div class="ad_kicker">Limelight · Stage door</div>
+    <h1 class="ad_word">Crew only</h1>
+    <p class="ad_line">This door is for the crew. The show is out front.</p>
+    <a class="ll-btn ll-btn-lg is-on ad_home_big" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Back to Limelight</a>
+    <div class="ad_more"><a class="ll-btn ll-btn-lg" href="/lab">Open the Lab</a><a class="ll-btn ll-btn-lg" href="/learn">Learn lighting</a></div>
+    <div class="ad_crew">
+      <label for="pw">Crew sign-in</label>
+      <form id="gateForm" autocomplete="off"><input id="pw" type="password" placeholder="Password" aria-label="Password"><button class="ll-btn" type="submit">Open</button></form>
+      <p class="ad_err" id="err"></p>
+    </div>
+  </main>
+</div>
+
+<div class="ad_wrap" id="desk" hidden>
+  <div class="ad_top">
+    <a class="ll-btn ad_home" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Home</a>
+    <button type="button" class="ll-btn ad_home" id="signOut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5v16h-5"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h10"/></svg>Sign out</button>
+  </div>
+  <h1 class="ad_title">Limelight Admin</h1>
+  <p class="ad_sub">Ready-made email replies and every address the site uses. Click Copy, paste into Gmail, fill in the [brackets].</p>
+  <div class="ad_tabs" role="tablist">
+    <button class="ll-btn is-on" data-tab="replies" role="tab">Quick replies</button>
+    <button class="ll-btn" data-tab="urls" role="tab">Every URL</button>
+  </div>
+  <section id="tab-replies">
+    <input class="ad_find" id="find" type="search" placeholder="Find a reply (save, Chromebook, teacher…)" aria-label="Find a reply">
+    <div class="ad_grid" id="replies"></div>
+  </section>
+  <section id="tab-urls" hidden>
+    <div id="urls"></div>
+  </section>
+</div>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+{
+ "name": "Eight lights",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": -10,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    132,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front CL",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 15,
+   "channelNumber": 2,
+   "position": {
+    "x": -3.5,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    130,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front CR",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 29,
+   "channelNumber": 3,
+   "position": {
+    "x": 3.5,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    126,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 43,
+   "channelNumber": 4,
+   "position": {
+    "x": 10,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    124,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 57,
+   "channelNumber": 5,
+   "position": {
+    "x": -10,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    205,
+    0,
+    186,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 5,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back CL",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 71,
+   "channelNumber": 6,
+   "position": {
+    "x": -3.5,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    210,
+    0,
+    185,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 6,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back CR",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 85,
+   "channelNumber": 7,
+   "position": {
+    "x": 3.5,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    46,
+    0,
+    185,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 7,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 99,
+   "channelNumber": 8,
+   "position": {
+    "x": 10,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    51,
+    0,
+    186,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    },
+    {
+     "id": 3
+    },
+    {
+     "id": 4
+    },
+    {
+     "id": 5
+    },
+    {
+     "id": 6
+    },
+    {
+     "id": 7
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [
+     {
+      "position": [
+       -8,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 1
+     },
+     {
+      "position": [
+       -2.7,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 0
+     },
+     {
+      "position": [
+       2.7,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 3
+     },
+     {
+      "position": [
+       8,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 2
+     }
+    ],
+    "blocks": [],
+    "walls": [],
+    "props": []
+   }
+  }
+ }
+}

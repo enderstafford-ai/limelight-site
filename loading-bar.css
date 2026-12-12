@@ -1,0 +1,53 @@
+
+
+.ll-loadbar{
+  position:fixed;left:50%;top:50%;
+  width:142px;height:56px;margin:-6px 0 0 -71px;
+  display:flex;justify-content:space-between;
+  pointer-events:none;
+}
+.ll-loadbar > i{
+  position:relative;display:block;width:16px;height:56px;
+  
+  background:linear-gradient(90deg,transparent 7px,rgba(140,150,140,.38) 7px 9px,transparent 9px) 0 4px/16px 48px no-repeat;
+}
+
+.ll-loadbar > i::before{
+  content:'';position:absolute;left:6px;top:4px;bottom:4px;width:4px;border-radius:2px;
+  transform-origin:50% 100%;
+  animation:ll-loadbar-fill 1.1s ease-in-out infinite alternate;
+  will-change:transform;
+}
+
+.ll-loadbar > i::after{
+  content:'';position:absolute;left:0;bottom:0;width:16px;height:8px;border-radius:2px;
+  background:#d7ddd8;box-shadow:0 1px 2px rgba(0,0,0,.4);
+  animation:ll-loadbar-cap 1.1s ease-in-out infinite alternate;
+  will-change:transform;
+}
+.ll-loadbar > i:nth-child(1)::before{background:#f282ff}
+.ll-loadbar > i:nth-child(2)::before{background:#4cbe79}
+.ll-loadbar > i:nth-child(3)::before{background:#e2c752}
+.ll-loadbar > i:nth-child(4)::before{background:#48b2ff}
+.ll-loadbar > i:nth-child(2)::before,.ll-loadbar > i:nth-child(2)::after{animation-delay:-.28s}
+.ll-loadbar > i:nth-child(3)::before,.ll-loadbar > i:nth-child(3)::after{animation-delay:-.55s}
+.ll-loadbar > i:nth-child(4)::before,.ll-loadbar > i:nth-child(4)::after{animation-delay:-.83s}
+:root[data-theme="light"] .ll-loadbar > i::after{background:#fff;box-shadow:0 0 0 1px #7d877f,0 1px 2px rgba(0,0,0,.2)}
+:root[data-theme="light"] .ll-loadbar > i{background-image:linear-gradient(90deg,transparent 7px,rgba(60,70,62,.35) 7px 9px,transparent 9px)}
+
+:root[data-theme="light"] .ll-loadbar-dark .ll-loadbar > i::after{background:#d7ddd8;box-shadow:0 1px 2px rgba(0,0,0,.4)}
+:root[data-theme="light"] .ll-loadbar-dark .ll-loadbar > i{background-image:linear-gradient(90deg,transparent 7px,rgba(140,150,140,.38) 7px 9px,transparent 9px)}
+@keyframes ll-loadbar-fill{from{transform:scaleY(.08)}to{transform:scaleY(1)}}
+@keyframes ll-loadbar-cap{from{transform:translateY(-1px)}to{transform:translateY(-48px)}}
+.ll-loadbar-label{
+  position:fixed;left:16px;right:16px;top:50%;margin:-36px 0 0;
+  text-align:center;
+  font:400 13px/20px roboto-regular,Roboto,system-ui,sans-serif;letter-spacing:.04em;
+  color:#c8d0c4;
+  pointer-events:none;
+}
+:root[data-theme="light"] .ll-loadbar-label{color:#3a4038}
+
+.ll-loadbar-dark .ll-loadbar-label,:root[data-theme="light"] .ll-loadbar-dark .ll-loadbar-label{color:#c8d0c4}
+
+.ll-loadbar-boxed .ll-loadbar,.ll-loadbar-boxed .ll-loadbar-label{position:absolute}

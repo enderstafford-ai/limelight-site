@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Join the Limelight App beta</title>
+<meta name="description" content="The Limelight App runs real stage lights from your computer (Mac, Windows or Chromebook). Put in your email and we will keep you updated as the beta opens.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="/wide.css">
+<script src="/wide.js"></script>
+<script src="/theme-chip.js"></script>
+<style>
+  
+  .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  .sr_only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  form{max-width:640px}
+  .field{display:block;margin:0 0 16px}
+  .field_l{display:block;margin:0 0 6px;color:var(--ink-strong);font:600 14px/1.4 roboto-medium,sans-serif}
+  .field_l small{color:var(--secondary-light-alt);font:400 13px/1.4 roboto-regular,sans-serif;margin-left:4px}
+  .in{display:block;width:100%;box-sizing:border-box;padding:11px 12px;border-radius:6px;
+      background:var(--primary-light);border:1px solid var(--primary-lighter);color:var(--ink-strong);
+      font:400 15px/1.45 roboto-regular,sans-serif}
+  :root[data-theme="light"] .in{background:var(--primary-lighter);border-color:var(--primary-dark)}
+  .in:focus{outline:2px solid var(--accent-sea-green);outline-offset:1px;border-color:transparent}
+  .in::placeholder{color:var(--secondary-light-alt)}
+  textarea.in{min-height:160px;resize:vertical}
+  select.in{appearance:none;-webkit-appearance:none;padding-right:38px;cursor:pointer;
+    background-image:linear-gradient(45deg,transparent 50%,var(--secondary-lighter) 50%),linear-gradient(135deg,var(--secondary-lighter) 50%,transparent 50%);
+    background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  select.in option{color:initial}
+  .two{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .send{width:100%;margin-top:4px}
+  .send[disabled]{opacity:.55;cursor:progress}
+  .note{margin:10px 0 0;color:var(--secondary-light-alt);font:400 13px/1.6 roboto-regular,sans-serif}
+  
+  .status{position:relative;overflow:hidden;margin:16px 0 0;padding:16px 16px 14px;border-radius:10px;background:var(--card);
+          border:1px solid var(--primary-lighter-alt)}
+  .status::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent 0%,rgba(79,191,135,.9) 14%,transparent 26%,rgba(91,169,230,.9) 42%,transparent 54%,rgba(232,180,74,.9) 70%,transparent 82%,rgba(224,115,95,.9) 94%,transparent 100%)}
+  .status[hidden]{display:none}
+  .status h3{margin:0 0 4px;color:var(--accent-sea-green)}
+  .status p{margin:0}
+  .status.is-error{border-color:var(--accent-maroon)}
+  .status.is-error::before{background:var(--accent-maroon)}
+  .status.is-error h3{color:var(--accent-maroon)}
+  .field.is-missing .in{border-color:var(--accent-maroon)}
+  .missing{display:none;margin:6px 0 0;color:var(--accent-maroon);font:500 13px/1.4 roboto-regular,sans-serif}
+  .field.is-missing .missing{display:block}
+  .no_theater{position:relative;overflow:hidden;margin:0 0 14px;padding:13px 16px 11px;border-radius:10px;border:1px solid var(--primary-lighter-alt);background:var(--card);color:var(--ink-strong);font:400 14px/1.5 roboto-regular,sans-serif}
+  .no_theater::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent 0%,rgba(79,191,135,.9) 14%,transparent 26%,rgba(91,169,230,.9) 42%,transparent 54%,rgba(232,180,74,.9) 70%,transparent 82%,rgba(224,115,95,.9) 94%,transparent 100%)}
+  .no_theater b{font-family:roboto-medium,sans-serif}
+  fieldset.yn{border:0;padding:0;min-width:0}
+  .field[hidden]{display:none}
+  .yn_row{display:flex;gap:10px;flex-wrap:wrap}
+  .yn_opt{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid var(--primary-lighter-alt);border-radius:8px;background:var(--card);color:var(--ink-strong);font:500 15px/1.3 roboto-regular,sans-serif;cursor:pointer}
+  .yn_opt input{width:18px;height:18px;margin:0;accent-color:var(--accent-sea-green)}
+  .yn_opt:has(input:checked){border-color:var(--accent-sea-green)}
+  .field.yn.is-missing .yn_opt{border-color:var(--accent-maroon)}
+  .check_row{display:flex;align-items:flex-start;gap:10px;color:var(--ink-strong);font:500 15px/1.45 roboto-regular,sans-serif;cursor:pointer}
+  .check_row input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--accent-sea-green)}
+  .check_row small{color:var(--secondary-light-alt);font:400 13px/1.4 roboto-regular,sans-serif}
+  .field.check.is-missing .check_row input{outline:2px solid var(--accent-maroon);outline-offset:2px}
+  .footer_mail{margin:0 0 6px;color:var(--secondary-lighter);font:400 15px/1.6 roboto-regular,sans-serif;overflow-wrap:anywhere}
+  .footer_mail a{color:var(--ink-strong);font-family:roboto-medium,sans-serif;text-underline-offset:3px}
+  .spam_note{display:block;margin:6px 0 0;color:var(--secondary-light-alt);font:400 13px/1.4 roboto-regular,sans-serif}
+  .what{max-width:640px;margin:0 0 6px;padding:0;list-style:none;columns:auto !important;column-count:1 !important}
+  section.what_sec{border-top:0;padding-top:4px}
+  .what li{position:relative;padding:6px 0 6px 22px;color:var(--secondary-lighter);font:400 15px/1.55 roboto-regular,sans-serif}
+  .what li::before{content:'';position:absolute;left:4px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--accent-sea-green)}
+  .what b{color:var(--ink-strong);font-family:roboto-medium,sans-serif;font-weight:500}
+  .count_note{margin:0 0 18px;color:var(--secondary-light-alt);font:400 13px/1.5 roboto-regular,sans-serif}
+</style>
+<script src="/visits.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Site">
+  <span class="brand_row"><span class="brand"><a href="/">Limelight</a></span></span>
+  <span class="nav_right">
+    <span class="nav_links">
+      <a class="ll-btn" href="/learn">Limelight Learn</a>
+      <a class="ll-btn" href="/lab">Lighting</a>
+      <a class="ll-btn" href="/for-teachers">For teachers</a>
+    </span>
+    <span data-theme-chip></span>
+  </span>
+</nav>
+
+<header>
+  <p class="kicker">The Limelight App</p>
+  <h1>Run real lights with Limelight.</h1>
+  <p class="lede">The Limelight App is the same Limelight you know, on your computer (Mac, Windows or Chromebook), connected to the lights in your theater. It's in beta. Put in your email and we'll keep you updated as things progress.</p>
+</header>
+
+<main>
+<section class="what_sec" aria-labelledby="what_h">
+  <h2 id="what_h" class="sr_only">What the app adds</h2>
+  <ul class="what">
+    <li><b>Real lights.</b> A USB-DMX dongle, a network node, or an ETC Ion over the network.</li>
+    <li><b>Up to 500 lights.</b> Over as many universes as they need, with an Overview that shows every light at once.</li>
+    <li><b>Your shows saved for you.</b> Every show lives in your Documents folder, saved as you work.</li>
+    <li><b>Already learned.</b> If your students learned on limelight.show, they already know how to run it.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="form_h">
+  <h2 id="form_h" class="sr_only">Join the beta</h2>
+  <form id="beta" novalidate>
+    <div class="two">
+      <label class="field" id="f_email">
+        <span class="field_l">Email</span>
+        <input class="in" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com" required>
+        <span class="missing">That doesn't look like an email address.</span>
+        <span class="spam_note">Heads-up: our emails will probably land in your spam or junk folder, so check there.</span>
+      </label>
+      <label class="field">
+        <span class="field_l">Name</span>
+        <input class="in" name="name" type="text" autocomplete="name" maxlength="100" required>
+        <span class="missing">Please type your name.</span>
+      </label>
+    </div>
+    <div class="two">
+      <label class="field">
+        <span class="field_l">You are a</span>
+        <select class="in" name="role" required>
+          <option value="" selected disabled>Pick one</option>
+          <option value="teacher">Theater teacher</option>
+          <option value="student">Student</option>
+          <option value="tech">Theater or church tech</option>
+          <option value="designer">Lighting designer</option>
+          <option value="volunteer">Community theater volunteer</option>
+          <option value="other">Something else</option>
+        </select>
+        <span class="missing">Please pick one.</span>
+      </label>
+      <label class="field">
+        <span class="field_l">Kind of place</span>
+        <select class="in" name="kind" required>
+          <option value="" selected disabled>Pick one</option>
+          <option value="school">School</option>
+          <option value="church">Church</option>
+          <option value="community">Community theater</option>
+          <option value="pro">Professional theater</option>
+          <option value="other">Something else, or none</option>
+        </select>
+        <span class="missing">Please pick one.</span>
+      </label>
+    </div>
+    <div class="two">
+      <label class="field">
+        <span class="field_l">Where <small>optional: its name</small></span>
+        <input class="in" name="place" type="text" autocomplete="organization" maxlength="120">
+      </label>
+      <label class="field">
+        <span class="field_l">The light board you use now</span>
+        <input class="in" name="board" type="text" maxlength="80" placeholder="ETC Ion, Lightkey, none ..." required>
+        <span class="missing">Please type your board, or "none".</span>
+      </label>
+    </div>
+    <fieldset class="field yn" id="f_theater">
+      <legend class="field_l">Do you have access to a theater?</legend>
+      <span class="yn_row">
+        <label class="yn_opt"><input type="radio" name="theater" value="yes" required> Yes</label>
+        <label class="yn_opt"><input type="radio" name="theater" value="no"> No</label>
+      </span>
+      <span class="missing">Please pick Yes or No.</span>
+    </fieldset>
+    <label class="field" id="f_size" hidden>
+      <span class="field_l">About how big is it?</span>
+      <input class="in" name="size" type="text" maxlength="80" placeholder="About 400 seats, a black box for 80 ...">
+      <span class="missing">Please give a rough size, like "about 400 seats".</span>
+    </label>
+    <p class="no_theater" data-marker="no-theater"><b>You do not need access to a theater.</b> You do need a computer, but no theater, no light board and no real lights. If you don't have one, we still want your help.</p>
+    <fieldset class="field yn" id="f_computer">
+      <legend class="field_l">I have access to a</legend>
+      <span class="yn_row">
+        <label class="yn_opt"><input type="radio" name="computer" value="mac" required> Mac</label>
+        <label class="yn_opt"><input type="radio" name="computer" value="windows"> Windows computer</label>
+        <label class="yn_opt"><input type="radio" name="computer" value="chromebook"> Chromebook</label>
+      </span>
+      <span class="missing">Please pick the computer you have.</span>
+    </fieldset>
+    <label class="field" id="f_model" hidden>
+      <span class="field_l" id="model_l">What type of Mac? <small>If you don't know, leave it blank.</small></span>
+      <input class="in" name="model" type="text" maxlength="80" placeholder="MacBook Air, iMac ...">
+    </label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="ll-btn ll-btn-lg is-on send" type="submit">Keep me updated</button>
+    <p class="note">We use your email only for news about the Limelight App beta. Nothing is shared or sold. Write to us and we'll take you off the list.</p>
+    <div class="status" id="status" role="status" aria-live="polite" hidden>
+      <h3 id="status_h"></h3>
+      <p id="status_p"></p>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><a href="/">Limelight</a> &middot; <a href="/lab">Open the tool</a> &middot; <a href="/for-teachers/">For teachers</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/legal/">Terms, privacy and credits</a></p>
+</footer>
+</div>
+<script src="/beta/beta.js"></script>
+</body>
+</html>

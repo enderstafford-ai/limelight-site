@@ -1,0 +1,1170 @@
+{
+ "name": "Calling the show",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": -10,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    132,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front CL",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 15,
+   "channelNumber": 2,
+   "position": {
+    "x": -3.5,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    130,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front CR",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 29,
+   "channelNumber": 3,
+   "position": {
+    "x": 3.5,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    126,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 43,
+   "channelNumber": 4,
+   "position": {
+    "x": 10,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    124,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 57,
+   "channelNumber": 5,
+   "position": {
+    "x": -10,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    205,
+    0,
+    186,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 5,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back CL",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 71,
+   "channelNumber": 6,
+   "position": {
+    "x": -3.5,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    210,
+    0,
+    185,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 6,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back CR",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 85,
+   "channelNumber": 7,
+   "position": {
+    "x": 3.5,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 2.7,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    46,
+    0,
+    185,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 7,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 99,
+   "channelNumber": 8,
+   "position": {
+    "x": 10,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 8,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    51,
+    0,
+    186,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    },
+    {
+     "id": 3
+    },
+    {
+     "id": 4
+    },
+    {
+     "id": 5
+    },
+    {
+     "id": 6
+    },
+    {
+     "id": 7
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [
+   {
+    "id": "call-1",
+    "name": "Preset — a glow on the set",
+    "number": 1,
+    "fadeIn": 5,
+    "snapshot": {
+     "1": {
+      "intensity": 40,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "2": {
+      "intensity": 40,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "3": {
+      "intensity": 40,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "4": {
+      "intensity": 40,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "5": {
+      "intensity": 30,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 30,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 30,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 30,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     }
+    }
+   },
+   {
+    "id": "call-2",
+    "name": "Lights up, morning",
+    "number": 2,
+    "fadeIn": 3,
+    "snapshot": {
+     "1": {
+      "intensity": 200,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "2": {
+      "intensity": 200,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "3": {
+      "intensity": 200,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "4": {
+      "intensity": 200,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "5": {
+      "intensity": 120,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 120,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 120,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 120,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     }
+    }
+   },
+   {
+    "id": "call-3",
+    "name": "Special on center",
+    "number": 3,
+    "fadeIn": 4,
+    "snapshot": {
+     "1": {
+      "intensity": 60,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "2": {
+      "intensity": 200,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "3": {
+      "intensity": 200,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "4": {
+      "intensity": 60,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "5": {
+      "intensity": 40,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 40,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 40,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 40,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     }
+    }
+   },
+   {
+    "id": "call-4",
+    "name": "Evening comes in",
+    "number": 4,
+    "fadeIn": 8,
+    "snapshot": {
+     "1": {
+      "intensity": 140,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       190,
+       130
+      ]
+     },
+     "2": {
+      "intensity": 140,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       190,
+       130
+      ]
+     },
+     "3": {
+      "intensity": 140,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       190,
+       130
+      ]
+     },
+     "4": {
+      "intensity": 140,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       190,
+       130
+      ]
+     },
+     "5": {
+      "intensity": 200,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       60,
+       80,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 200,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       60,
+       80,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 200,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       60,
+       80,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 200,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       60,
+       80,
+       255
+      ]
+     }
+    }
+   },
+   {
+    "id": "call-5",
+    "name": "The door slams — snap",
+    "number": 5,
+    "fadeIn": 0,
+    "snapshot": {
+     "1": {
+      "intensity": 0,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     },
+     "2": {
+      "intensity": 0,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     },
+     "3": {
+      "intensity": 0,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     },
+     "4": {
+      "intensity": 0,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     },
+     "5": {
+      "intensity": 255,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       40,
+       60,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 255,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       40,
+       60,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 255,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       40,
+       60,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 255,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       40,
+       60,
+       255
+      ]
+     }
+    }
+   },
+   {
+    "id": "call-6",
+    "name": "Blackout",
+    "number": 6,
+    "fadeIn": 2,
+    "snapshot": {
+     "1": {
+      "intensity": 0,
+      "pan": 132,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "2": {
+      "intensity": 0,
+      "pan": 130,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "3": {
+      "intensity": 0,
+      "pan": 126,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "4": {
+      "intensity": 0,
+      "pan": 124,
+      "tilt": 192,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       255,
+       220,
+       180
+      ]
+     },
+     "5": {
+      "intensity": 0,
+      "pan": 205,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "6": {
+      "intensity": 0,
+      "pan": 210,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "7": {
+      "intensity": 0,
+      "pan": 46,
+      "tilt": 185,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     },
+     "8": {
+      "intensity": 0,
+      "pan": 51,
+      "tilt": 186,
+      "zoom": 128,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "color": [
+       110,
+       140,
+       255
+      ]
+     }
+    }
+   }
+  ],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [
+     {
+      "position": [
+       -8,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 1
+     },
+     {
+      "position": [
+       -2.7,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 0
+     },
+     {
+      "position": [
+       2.7,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 3
+     },
+     {
+      "position": [
+       8,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 2
+     }
+    ],
+    "blocks": [],
+    "walls": [],
+    "props": []
+   }
+  }
+ }
+}

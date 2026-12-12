@@ -1,0 +1,387 @@
+{
+  "name": "Test Rig",
+  "bpm": 120,
+  "fixtures": [
+    {
+      "category": "Moving Head",
+      "chStart": 0,
+      "channelNumber": 1,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 0,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 1",
+      "position": {
+        "x": -7.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    },
+    {
+      "category": "Moving Head",
+      "chStart": 16,
+      "channelNumber": 2,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 1,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 2",
+      "position": {
+        "x": -4.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    },
+    {
+      "category": "Moving Head",
+      "chStart": 32,
+      "channelNumber": 3,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 2,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 3",
+      "position": {
+        "x": -1.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    },
+    {
+      "category": "Moving Head",
+      "chStart": 48,
+      "channelNumber": 4,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 3,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 4",
+      "position": {
+        "x": 1.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    },
+    {
+      "category": "Moving Head",
+      "chStart": 64,
+      "channelNumber": 5,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 4,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 5",
+      "position": {
+        "x": 4.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    },
+    {
+      "category": "Moving Head",
+      "chStart": 80,
+      "channelNumber": 6,
+      "gobo": 0,
+      "goboEdge": 0,
+      "goboSpin": 0,
+      "id": 5,
+      "lightType": "mover",
+      "manufacturer": "martin",
+      "mode": "Mode 1",
+      "model": "mac-aura",
+      "name": "Mover 6",
+      "position": {
+        "x": 7.5,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      },
+      "universe": 0
+    }
+  ],
+  "universes": [
+    {
+      "color": "#D9416B",
+      "fixtures": [
+        {
+          "category": "Moving Head",
+          "chStart": 0,
+          "channelNumber": 1,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 0,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 1",
+          "position": {
+            "x": -7.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        },
+        {
+          "category": "Moving Head",
+          "chStart": 16,
+          "channelNumber": 2,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 1,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 2",
+          "position": {
+            "x": -4.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        },
+        {
+          "category": "Moving Head",
+          "chStart": 32,
+          "channelNumber": 3,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 2,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 3",
+          "position": {
+            "x": -1.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        },
+        {
+          "category": "Moving Head",
+          "chStart": 48,
+          "channelNumber": 4,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 3,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 4",
+          "position": {
+            "x": 1.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        },
+        {
+          "category": "Moving Head",
+          "chStart": 64,
+          "channelNumber": 5,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 4,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 5",
+          "position": {
+            "x": 4.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        },
+        {
+          "category": "Moving Head",
+          "chStart": 80,
+          "channelNumber": 6,
+          "gobo": 0,
+          "goboEdge": 0,
+          "goboSpin": 0,
+          "id": 5,
+          "lightType": "mover",
+          "manufacturer": "martin",
+          "mode": "Mode 1",
+          "model": "mac-aura",
+          "name": "Mover 6",
+          "position": {
+            "x": 7.5,
+            "y": 0,
+            "z": 8
+          },
+          "rotation": {
+            "x": 179,
+            "y": 0,
+            "z": 0
+          },
+          "universe": 0
+        }
+      ],
+      "id": 0,
+      "name": "Universe 0"
+    },
+    {
+      "color": "#8F5BC9",
+      "fixtures": [],
+      "id": 1,
+      "name": "Universe 1"
+    },
+    {
+      "color": "#5A8CD3",
+      "fixtures": [],
+      "id": 2,
+      "name": "Universe 2"
+    },
+    {
+      "color": "#38B553",
+      "fixtures": [],
+      "id": 3,
+      "name": "Universe 3"
+    }
+  ],
+  "groups": [
+    {
+      "chases": [],
+      "color": "#D9416B",
+      "cues": [],
+      "disabled": false,
+      "fixtures": [],
+      "id": 0,
+      "master": 255,
+      "name": "Group 0",
+      "solo": false
+    },
+    {
+      "chases": [],
+      "color": "#E046A6",
+      "cues": [],
+      "disabled": false,
+      "fixtures": [],
+      "id": 1,
+      "master": 255,
+      "name": "Group 1",
+      "solo": false
+    },
+    {
+      "chases": [],
+      "color": "#A45BC9",
+      "cues": [],
+      "disabled": false,
+      "fixtures": [],
+      "id": 2,
+      "master": 255,
+      "name": "Group 2",
+      "solo": false
+    },
+    {
+      "chases": [],
+      "color": "#8F5BC9",
+      "cues": [],
+      "disabled": false,
+      "fixtures": [],
+      "id": 3,
+      "master": 255,
+      "name": "Group 3",
+      "solo": false
+    }
+  ],
+  "visualizer": {
+    "globalFoggingState": 1,
+    "globalFoggingDensity": 70,
+    "globalFoggingTurbulences": 50,
+    "globalBrightness": 60,
+    "autoRotate": false
+  },
+  "selectedOutputs": []
+}

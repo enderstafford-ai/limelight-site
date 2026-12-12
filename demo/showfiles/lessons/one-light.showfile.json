@@ -1,0 +1,97 @@
+{
+ "name": "One light",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Light 1",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": 0,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    60,
+    230,
+    128,
+    0,
+    191,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [
+     {
+      "position": [
+       0,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 0
+     }
+    ],
+    "blocks": [],
+    "walls": [],
+    "props": []
+   }
+  }
+ }
+}

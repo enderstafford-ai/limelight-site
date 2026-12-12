@@ -1,0 +1,144 @@
+{
+ "name": "Two spots",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Spot L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": -3.5,
+    "y": 2,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -0.8,
+    "y": 10,
+    "z": 2.7
+   },
+   "dmx": [
+    22,
+    200,
+    170,
+    137,
+    0,
+    191,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Spot R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 15,
+   "channelNumber": 2,
+   "position": {
+    "x": 3.5,
+    "y": 2,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0.8,
+    "y": 10,
+    "z": 2.7
+   },
+   "dmx": [
+    22,
+    200,
+    170,
+    119,
+    0,
+    191,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [],
+    "blocks": [],
+    "walls": [
+     {
+      "position": [
+       0,
+       10.2,
+       0.9
+      ],
+      "visible": true,
+      "length": 14,
+      "height": 4.5,
+      "rotZ": 0
+     }
+    ],
+    "props": []
+   }
+  }
+ }
+}

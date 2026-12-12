@@ -1,0 +1,251 @@
+{
+ "name": "Something is wrong",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front L",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": -8,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": -6,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    255,
+    230,
+    132,
+    0,
+    192,
+    0,
+    0,
+    0,
+    0,
+    0,
+    28,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front C",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 15,
+   "channelNumber": 2,
+   "position": {
+    "x": 0,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": null,
+   "dmx": [
+    22,
+    255,
+    230,
+    128,
+    0,
+    20,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front R",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 29,
+   "channelNumber": 3,
+   "position": {
+    "x": 8,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 6,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    124,
+    0,
+    192,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 43,
+   "channelNumber": 4,
+   "position": {
+    "x": 0,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    200,
+    230,
+    213,
+    0,
+    185,
+    0,
+    0,
+    0,
+    120,
+    150,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    },
+    {
+     "id": 3
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [
+     {
+      "position": [
+       -6,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 1
+     },
+     {
+      "position": [
+       0,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 0
+     },
+     {
+      "position": [
+       6,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 2
+     }
+    ],
+    "blocks": [],
+    "walls": [],
+    "props": []
+   }
+  }
+ }
+}

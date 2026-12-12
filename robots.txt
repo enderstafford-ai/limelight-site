@@ -1,0 +1,197 @@
+# limelight.show
+# Everything public may be crawled, and the owner wants answer engines to
+# cite it, so the AI crawlers are named and allowed on purpose.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /learnsound12345678
+Disallow: /learn12345678
+Disallow: /sound/
+Disallow: /sound12345678/
+Disallow: /mix/
+Disallow: /mix12345678/
+Disallow: /motion
+
+Sitemap: https://limelight.show/sitemap.xml

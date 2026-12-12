@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   width="1324"
+   height="586"
+   version="1.0"
+   sodipodi:docname="Kelvin_Temperature_Chart.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <!-- Limelight: white ground so the drawing reads on the dark course page (the original assumes white paper). -->
+  <rect x="-100000" y="-100000" width="200000" height="200000" fill="#fff"/>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs5">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient3534">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop3536" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop3538" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3180">
+      <stop
+         style="stop-color:#003379;stop-opacity:1;"
+         offset="0"
+         id="stop3182" />
+      <stop
+         id="stop3188"
+         offset="0.07796685"
+         style="stop-color:#77cbe7;stop-opacity:1;" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="1"
+         id="stop3184" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3164">
+      <stop
+         style="stop-color:#ffff01;stop-opacity:1;"
+         offset="0"
+         id="stop3166" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="1"
+         id="stop3168" />
+    </linearGradient>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective9" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3180"
+       id="linearGradient3488"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(1.6929645,1.2257404)"
+       x1="877.28577"
+       y1="222.26529"
+       x2="595.29004"
+       y2="222.26529" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3164"
+       id="linearGradient3490"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0035622,0,0,1.0035622,-2.15893,-0.1619435)"
+       x1="529.77142"
+       y1="222.8591"
+       x2="550.89532"
+       y2="222.8591" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3534"
+       id="linearGradient3540"
+       x1="652.71252"
+       y1="-125.0738"
+       x2="652.71252"
+       y2="320.39542"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,0.6400183,-15.850362,40.307363)" />
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-height="1124"
+     inkscape:window-width="1919"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     inkscape:zoom="0.83534743"
+     inkscape:cx="838.7123"
+     inkscape:cy="126.45327"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:current-layer="g3492" />
+  <rect
+     style="fill:#ff6600"
+     id="rect2392"
+     width="0"
+     height="2.1162057"
+     x="639.51733"
+     y="110.70021" />
+  <g
+     id="g3385"
+     transform="translate(17.85929,-20.763319)">
+    <rect
+       y="30.98011"
+       x="958.88245"
+       height="5.9855332"
+       width="1.1971067"
+       id="rect3194"
+       style="fill:#000000;stroke:none;stroke-opacity:1" />
+    <g
+       id="g3453"
+       transform="translate(-25.394468,-3.3859287)">
+      <g
+         id="g3214"
+         transform="translate(-1.382122,-18)">
+        <rect
+           style="fill:#000000;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           id="rect3192"
+           width="1219.781"
+           height="68.565063"
+           x="51.635418"
+           y="189.2085" />
+        <rect
+           y="192.42973"
+           x="55.556736"
+           height="62.122589"
+           width="1212.3712"
+           id="rect2384"
+           style="fill:url(#linearGradient3488);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.98795456px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <rect
+           y="192.4718"
+           x="55.547279"
+           height="61.996284"
+           width="119.99198"
+           id="rect2386"
+           style="fill:#ff0000;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+        <rect
+           style="fill:#ff6600;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           id="rect2388"
+           width="104.43473"
+           height="61.98159"
+           x="175.01094"
+           y="192.50023" />
+        <rect
+           y="192.48436"
+           x="278.16446"
+           height="62.013317"
+           width="327.90607"
+           id="rect2390"
+           style="fill:url(#linearGradient3490);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      </g>
+      <path
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 51.830054,138.90812 L 51.830054,276.88473"
+         id="path3200" />
+      <text
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="17.240486"
+         y="130.4433"
+         id="text3202"><tspan
+           sodipodi:role="line"
+           id="tspan3204"
+           x="17.240486"
+           y="130.4433"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">1500K</tspan></text>
+      <path
+         id="path3208"
+         d="M 1269.0716,138.90812 L 1269.0716,276.88473"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <text
+         id="text3210"
+         y="130.4433"
+         x="1234.4821"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="130.4433"
+           x="1234.4821"
+           id="tspan3212"
+           sodipodi:role="line">8000K</tspan></text>
+      <path
+         id="path3221"
+         d="M 171.54073,156.07629 L 171.54073,261.73102"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 275.54073,156.07629 L 275.54073,261.73102"
+         id="path3223" />
+      <path
+         id="path3225"
+         d="M 345.54073,156.07629 L 345.54073,261.73102"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 413.54073,156.07629 L 413.54073,261.73102"
+         id="path3227" />
+      <path
+         id="path3229"
+         d="M 535.54073,156.07629 L 535.54073,261.73102"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 593.54073,156.07629 L 593.54073,261.73102"
+         id="path3271" />
+      <path
+         id="path3273"
+         d="M 801.54073,156.07629 L 801.54073,261.73102"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:nodetypes="cc" />
+      <text
+         id="text3275"
+         y="179.85123"
+         x="-150.11005"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0,-1,1,0,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="179.85123"
+           x="-150.11005"
+           id="tspan3277"
+           sodipodi:role="line">2200K</tspan></text>
+      <text
+         transform="matrix(0,-1,1,0,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-150.11005"
+         y="283.85123"
+         id="text3279"><tspan
+           sodipodi:role="line"
+           id="tspan3281"
+           x="-150.11005"
+           y="283.85123"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">2700K</tspan></text>
+      <text
+         id="text3283"
+         y="353.85123"
+         x="-150.11005"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0,-1,1,0,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="353.85123"
+           x="-150.11005"
+           id="tspan3285"
+           sodipodi:role="line">3000K</tspan></text>
+      <text
+         transform="matrix(0,-1,1,0,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-150.11005"
+         y="421.85123"
+         id="text3287"><tspan
+           sodipodi:role="line"
+           id="tspan3289"
+           x="-150.11005"
+           y="421.85123"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">3200K</tspan></text>
+      <text
+         id="text3291"
+         y="541.8512"
+         x="-150.11005"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0,-1,1,0,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="541.8512"
+           x="-150.11005"
+           id="tspan3293"
+           sodipodi:role="line">4000K</tspan></text>
+      <text
+         transform="matrix(0,-1,1,0,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-150.11005"
+         y="599.8512"
+         id="text3295"><tspan
+           sodipodi:role="line"
+           id="tspan3297"
+           x="-150.11005"
+           y="599.8512"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">4200K</tspan></text>
+      <text
+         id="text3299"
+         y="807.8512"
+         x="-150.11005"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0,-1,1,0,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="807.8512"
+           x="-150.11005"
+           id="tspan3301"
+           sodipodi:role="line">5500K</tspan></text>
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+     x="1255.2992"
+     y="378.17087"
+     id="text3303"><tspan
+       sodipodi:role="line"
+       id="tspan3305"
+       x="1269.2054"
+       y="378.17087"
+       style="font-weight:bold;text-align:end;text-anchor:end;fill:#1a1a1a;-inkscape-font-specification:Bitstream Vera Sans Bold">Kelvin </tspan><tspan
+       sodipodi:role="line"
+       x="1269.2054"
+       y="428.17087"
+       id="tspan3508"
+       style="font-weight:bold;text-align:end;text-anchor:end;fill:#1a1a1a;-inkscape-font-specification:Bitstream Vera Sans Bold">Temperature </tspan><tspan
+       sodipodi:role="line"
+       x="1255.2992"
+       y="478.17087"
+       id="tspan3510"
+       style="font-weight:bold;text-align:end;text-anchor:end;fill:#1a1a1a;-inkscape-font-specification:Bitstream Vera Sans Bold">Chart</tspan></text>
+  <g
+     id="g3492"
+     transform="translate(-0.912568,-5.2281419)">
+    <g
+       id="g3672"
+       transform="translate(13.168174,-31.124774)">
+      <text
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-382.45001"
+         y="304.88498"
+         id="text3346"><tspan
+           sodipodi:role="line"
+           id="tspan3348"
+           x="-382.45001"
+           y="304.88498"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">High Pressure Sodium</tspan></text>
+      <text
+         id="text3425"
+         y="388.85272"
+         x="-337.53415"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="388.85272"
+           x="-337.53415"
+           id="tspan3427"
+           sodipodi:role="line">Standard Incandescent</tspan></text>
+      <text
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-133.54117"
+         y="446.19"
+         id="text3429"><tspan
+           sodipodi:role="line"
+           id="tspan3431"
+           x="-133.54117"
+           y="446.19"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">Halogen</tspan></text>
+      <text
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-196.09657"
+         y="503.24182"
+         id="text3433"><tspan
+           sodipodi:role="line"
+           id="tspan3435"
+           x="-196.09657"
+           y="503.24182"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">White Metal Halide</tspan></text>
+      <text
+         id="text3437"
+         y="814.0799"
+         x="4.2815151"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="814.0799"
+           x="4.2815151"
+           id="tspan3439"
+           sodipodi:role="line">Daylight Metal Halide</tspan></text>
+      <text
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"
+         xml:space="preserve"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         x="-236.68251"
+         y="596.42078"
+         id="text3441"><tspan
+           sodipodi:role="line"
+           id="tspan3443"
+           x="-236.68251"
+           y="596.42078"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans">Standard Clear Metal Halide</tspan></text>
+      <text
+         id="text3445"
+         y="647.24457"
+         x="-131.72192"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans"
+         xml:space="preserve"
+         transform="matrix(0.5945685,-0.804045,0.804045,0.5945685,0,0)"><tspan
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans"
+           y="647.24457"
+           x="-131.72192"
+           id="tspan3447"
+           sodipodi:role="line">Cool White Fluorescent</tspan></text>
+    </g>
+  </g>
+  <rect
+     style="fill:url(#linearGradient3540);fill-opacity:1;stroke:none;stroke-width:3.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect3532"
+     width="1211.3162"
+     height="29.797026"
+     x="46.863953"
+     y="150.28668"
+     ry="8.6682272" />
+</svg>

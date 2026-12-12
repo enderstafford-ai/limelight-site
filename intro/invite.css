@@ -1,0 +1,29 @@
+
+.ll_invite{position:fixed;right:20px;bottom:20px;z-index:60;width:min(340px,calc(100vw - 32px));box-sizing:border-box;
+  padding:16px 18px 16px;border-radius:14px;border:1px solid var(--secondary-light);
+  background:var(--card,var(--primary-light));color:var(--ink-strong);
+  box-shadow:0 14px 36px rgba(0,0,0,.34),0 2px 6px rgba(0,0,0,.2);
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .35s ease,transform .35s ease}
+:root[data-theme="light"] .ll_invite{box-shadow:0 14px 34px rgba(13,20,17,.16),0 2px 6px rgba(13,20,17,.1)}
+.ll_invite.is-open{opacity:1;transform:none;pointer-events:auto}
+.ll_invite[hidden]{display:none}
+.ll_invite_h{margin:0 26px 6px 0;font:700 16px/1.3 roboto-bold,sans-serif;color:var(--ink-strong)}
+.ll_invite_p{margin:0 0 12px;font:14px/1.5 roboto-regular,sans-serif;color:var(--secondary-lighter)}
+.ll_invite_go{display:inline-block;padding:8px 16px;border-radius:8px;border:1px solid var(--accent-sea-green);
+  background:var(--accent-sea-green);color:#06130b;font:600 14px/1.2 roboto-medium,roboto-regular,sans-serif;text-decoration:none;cursor:pointer}
+:root[data-theme="light"] .ll_invite_go{color:#fff}
+.ll_invite_go:hover{filter:brightness(1.08)}
+.ll_invite_go:focus-visible,.ll_invite_x:focus-visible{outline:2px solid var(--accent-sea-green);outline-offset:2px}
+.ll_invite_x{position:absolute;top:8px;right:8px;width:30px;height:30px;padding:0;border:0;border-radius:8px;background:none;
+  color:var(--secondary-lighter-alt);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ll_invite_x:hover{background:var(--secondary-dark);color:var(--ink-strong)}
+.ll_invite_x svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media (max-width:700px){
+  .ll_invite{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:auto;padding:10px 44px 10px 14px;border-radius:12px;
+    display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px}
+  .ll_invite_h{grid-column:1;margin:0;font-size:14px}
+  .ll_invite_p{display:none}
+  .ll_invite_go{grid-column:2;grid-row:1 / span 1;padding:7px 12px;font-size:13px;white-space:nowrap}
+  .ll_invite_x{top:50%;right:6px;margin-top:-15px}
+}
+@media (prefers-reduced-motion:reduce){.ll_invite{transition:none;transform:none}}

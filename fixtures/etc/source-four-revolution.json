@@ -1,0 +1,113 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Source Four Revolution",
+  "categories": ["Moving Head"],
+  "meta": {
+    "authors": ["From the ETC user manual"],
+    "createDate": "2026-10-06",
+    "lastModifyDate": "2026-10-06"
+  },
+  "comment": "Written from the ETC Source Four Revolution user manual's DMX table (page 10). A moving-yoke ellipsoidal (750 W HPL) with a built-in gel scroller: color comes ONLY from the scroller, there is no color mixing and no strobe. ACMA's Eos patches it as 'Revolution Wybron', 31 channels (base + modules + framing): 2/401-431, 432-462, 463-493. Scroller frame and module ranges are spread evenly here; the manual does not print them.",
+  "links": {
+    "manual": [
+      "https://www.manualsdir.com/manuals/559151/etc-source-four-revolution.html?page=14"
+    ],
+    "productPage": ["https://theatrecrafts.com/archive/documents/7160L1002-GB_S4_Revolution_Spec_Sht_vG.pdf"]
+  },
+  "physical": {
+    "power": 750,
+    "DMXconnector": "5-pin",
+    "bulb": { "type": "HPL 750W", "colorTemperature": 3250 },
+    "lens": { "name": "Zoom", "degreesMinMax": [15, 35] }
+  },
+  "wheels": {
+    "Color Scroller": {
+      "slots": [
+        { "type": "Open" },
+        { "type": "Color", "name": "Frame 2" }, { "type": "Color", "name": "Frame 3" },
+        { "type": "Color", "name": "Frame 4" }, { "type": "Color", "name": "Frame 5" },
+        { "type": "Color", "name": "Frame 6" }, { "type": "Color", "name": "Frame 7" },
+        { "type": "Color", "name": "Frame 8" }, { "type": "Color", "name": "Frame 9" },
+        { "type": "Color", "name": "Frame 10" }, { "type": "Color", "name": "Frame 11" },
+        { "type": "Color", "name": "Frame 12" }, { "type": "Color", "name": "Frame 13" },
+        { "type": "Color", "name": "Frame 14" }, { "type": "Color", "name": "Frame 15" },
+        { "type": "Color", "name": "Frame 16" }, { "type": "Color", "name": "Frame 17" },
+        { "type": "Color", "name": "Frame 18" }, { "type": "Color", "name": "Frame 19" },
+        { "type": "Color", "name": "Frame 20" }, { "type": "Color", "name": "Frame 21" },
+        { "type": "Color", "name": "Frame 22" }, { "type": "Color", "name": "Frame 23" },
+        { "type": "Color", "name": "Frame 24" }
+      ]
+    }
+  },
+  "availableChannels": {
+    "Intensity": { "capability": { "type": "Intensity" } },
+    "Pan": {
+      "fineChannelAliases": ["Pan fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Pan", "angleStart": "0deg", "angleEnd": "540deg" }
+    },
+    "Tilt": {
+      "fineChannelAliases": ["Tilt fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Tilt", "angleStart": "0deg", "angleEnd": "270deg" }
+    },
+    "Internal Media Frame": { "capability": { "type": "Maintenance", "comment": "Internal media frame (gobo/iris module carrier)" } },
+    "Focus": { "capability": { "type": "Focus", "distanceStart": "near", "distanceEnd": "far" } },
+    "Zoom": { "capability": { "type": "Zoom", "angleStart": "35deg", "angleEnd": "15deg" } },
+    "Focus Timing": { "capability": { "type": "Maintenance", "comment": "Timing for pan/tilt (F)" } },
+    "Color Timing": { "capability": { "type": "Maintenance", "comment": "Timing for the scroller (C)" } },
+    "Beam Timing": { "capability": { "type": "Maintenance", "comment": "Timing for focus, zoom, iris, wheels, shutters (B)" } },
+    "Reset": { "capability": { "type": "Maintenance", "comment": "Reset" } },
+    "Gel Scroller": {
+      "capability": { "type": "WheelSlot", "wheel": "Color Scroller", "slotNumberStart": 1, "slotNumberEnd": 24.99 }
+    },
+    "Fan Speed": { "capability": { "type": "Maintenance", "comment": "Fan speed control" } },
+    "Iris": { "capability": { "type": "Iris", "openPercentStart": "open", "openPercentEnd": "closed" } },
+    "Front Bay Wheel Position": { "capability": { "type": "Effect", "effectName": "Front bay module wheel position (depends on the module fitted)" } },
+    "Front Bay Wheel Function": { "capability": { "type": "Effect", "effectName": "Front bay module wheel function" } },
+    "Front Bay Wheel Rotation": {
+      "fineChannelAliases": ["Front Bay Wheel Rotation fine"],
+      "capability": { "type": "Effect", "effectName": "Front bay module index / rotation" }
+    },
+    "Rear Bay Wheel Position": { "capability": { "type": "Effect", "effectName": "Rear bay module wheel position" } },
+    "Rear Bay Wheel Function": { "capability": { "type": "Effect", "effectName": "Rear bay module wheel function" } },
+    "Rear Bay Wheel Rotation": {
+      "fineChannelAliases": ["Rear Bay Wheel Rotation fine"],
+      "capability": { "type": "Effect", "effectName": "Rear bay module index / rotation" }
+    },
+    "Shutter 1 In": { "capability": { "type": "BladeInsertion", "blade": "Top", "insertionStart": "out", "insertionEnd": "in" } },
+    "Shutter 1 Rotate": { "capability": { "type": "BladeRotation", "blade": "Top", "angleStart": "-45deg", "angleEnd": "45deg" } },
+    "Shutter 2 In": { "capability": { "type": "BladeInsertion", "blade": "Right", "insertionStart": "out", "insertionEnd": "in" } },
+    "Shutter 2 Rotate": { "capability": { "type": "BladeRotation", "blade": "Right", "angleStart": "-45deg", "angleEnd": "45deg" } },
+    "Shutter 3 In": { "capability": { "type": "BladeInsertion", "blade": "Bottom", "insertionStart": "out", "insertionEnd": "in" } },
+    "Shutter 3 Rotate": { "capability": { "type": "BladeRotation", "blade": "Bottom", "angleStart": "-45deg", "angleEnd": "45deg" } },
+    "Shutter 4 In": { "capability": { "type": "BladeInsertion", "blade": "Left", "insertionStart": "out", "insertionEnd": "in" } },
+    "Shutter 4 Rotate": { "capability": { "type": "BladeRotation", "blade": "Left", "angleStart": "-45deg", "angleEnd": "45deg" } }
+  },
+  "modes": [
+    {
+      "name": "Base + Modules + Framing",
+      "shortName": "31ch",
+      "channels": [
+        "Intensity", "Pan", "Pan fine", "Tilt", "Tilt fine",
+        "Internal Media Frame", "Focus", "Zoom",
+        "Focus Timing", "Color Timing", "Beam Timing", "Reset",
+        "Gel Scroller", "Fan Speed", "Iris",
+        "Front Bay Wheel Position", "Front Bay Wheel Function", "Front Bay Wheel Rotation", "Front Bay Wheel Rotation fine",
+        "Rear Bay Wheel Position", "Rear Bay Wheel Function", "Rear Bay Wheel Rotation", "Rear Bay Wheel Rotation fine",
+        "Shutter 1 In", "Shutter 1 Rotate", "Shutter 2 In", "Shutter 2 Rotate",
+        "Shutter 3 In", "Shutter 3 Rotate", "Shutter 4 In", "Shutter 4 Rotate"
+      ]
+    },
+    {
+      "name": "Base",
+      "shortName": "14ch",
+      "channels": [
+        "Intensity", "Pan", "Pan fine", "Tilt", "Tilt fine",
+        "Internal Media Frame", "Focus", "Zoom",
+        "Focus Timing", "Color Timing", "Beam Timing", "Reset",
+        "Gel Scroller", "Fan Speed"
+      ]
+    }
+  ]
+}

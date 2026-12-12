@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Limelight for School IT: What to Allow and What It Stores</title>
+<meta name="description" content="A one-page sheet for school IT: the one domain to allow, what Limelight stores, which services handle data, how long it is kept, and who to contact.">
+<link rel="canonical" href="https://limelight.show/for-teachers/it/">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="/wide.css">
+<script src="/wide.js"></script>
+<script src="/theme-chip.js"></script>
+<script src="/visits.js" defer></script>
+</head>
+<body class="ft">
+<div class="wrap">
+<nav>
+  <span class="brand_row"><span class="brand"><a href="/">Limelight</a></span></span>
+  <span class="nav_right">
+    <a class="ll-btn" href="/for-teachers">For teachers</a>
+    <a class="ll-btn" href="/legal/#privacy">Privacy</a>
+    <span data-theme-chip></span>
+  </span>
+</nav>
+
+<header>
+  <p class="kicker">For school IT</p>
+  <h1>What to allow, and what Limelight stores.</h1>
+  <p class="lede">A short sheet for the person who approves software at a school. It matches the <a href="/legal/#privacy">privacy page</a>, which is the full version. If the two ever differ, the privacy page is the one to trust.</p>
+</header>
+
+<main>
+<section id="allow">
+  <h2>What to allow</h2>
+  <p>One domain: <strong>limelight.show</strong>. The pages, the course, the tool and the few small server functions all come from it. There are no third-party scripts, fonts, images or trackers to allow. Students need a current browser and nothing installed.</p>
+</section>
+
+<section id="stored">
+  <h2>What is stored</h2>
+  <ul>
+    <li><strong>No accounts, no sign-in, no passwords.</strong> There is no list of students.</li>
+    <li><strong>No cookies.</strong> The site sets none.</li>
+    <li><strong>In the student's own browser:</strong> the show being worked on, course progress that has not been copied as a code, and the theme choice. Unsaved work is kept up to 7 days on that computer. Clearing site data removes it all. A name typed on the progress page stays in that browser unless the student chooses to hand in their progress code.</li>
+    <li><strong>A visit counter, without cookies.</strong> The site notes pages opened, time on each page, scroll depth, fixed names of buttons pressed, device kind, operating system family, country, and a code that changes every day. No name, no IP address, nothing typed. Browsers that send Global Privacy Control or Do Not Track are not counted.</li>
+    <li><strong>Only if someone presses Send:</strong> a feedback or contact message, an email address if they type one, and optionally a picture of the Limelight screen and a copy of their show.</li>
+  </ul>
+</section>
+
+<section id="services">
+  <h2>Services that handle data</h2>
+  <ul>
+    <li><strong>Vercel</strong> hosts the site, runs its functions and keeps short-lived logs. It also stores device records and report pictures in private storage.</li>
+    <li><strong>Upstash</strong> keeps the visit counting notes.</li>
+    <li><strong>Google</strong> runs a small Apps Script that emails reports and contact messages to the owner's inbox.</li>
+    <li>Namecheap forwards mail sent to the support address. Brevo sends some replies. Resend is used only if feedback email delivery is switched on.</li>
+  </ul>
+  <p>No data is sold or shared with advertisers or data brokers. The visitor's browser talks only to limelight.show.</p>
+</section>
+
+<section id="kept">
+  <h2>How long it is kept</h2>
+  <ul>
+    <li>Feedback reports, contact messages and email: deleted within 24 months, sooner on request.</li>
+    <li>Pictures sent with a report: deleted within 12 months, sooner on request.</li>
+    <li>Visit counting notes: deleted automatically after about 13 months.</li>
+    <li>Server function logs: kept by Vercel for a short time, then discarded.</li>
+  </ul>
+  <p>A school or parent can ask for a message to be deleted. We will do it within 30 days.</p>
+</section>
+
+<section id="contact">
+  <h2>Who to contact</h2>
+  <p>Questions, a written data agreement, or a deletion request: <a href="mailto:support@limelight.show">support@limelight.show</a> or the <a href="/contact">contact page</a>. To report a security problem, see <a href="/.well-known/security.txt">security.txt</a>.</p>
+</section>
+
+<section id="access">
+  <h2>Accessibility</h2>
+  <p>We are working to make the site and the course usable by students with disabilities and aim for WCAG 2.1 Level AA where the technology allows. There has been no formal accessibility audit and there is no VPAT. The 3D stage is a visual tool; if something is hard to use, write to us and we will work out another way to do the same lesson.</p>
+</section>
+
+<section id="notclaims">
+  <h2>What this page does not say</h2>
+  <p>It is a plain description of what the site does, not a legal opinion. We make no claim that Limelight is certified or compliant under any particular law. The <a href="/legal/#privacy">privacy page</a> lists our promises about student information.</p>
+</section>
+</main>
+
+<footer>
+  <p><a href="/">Limelight</a> &middot; <a href="/for-teachers">For teachers</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/legal/">Terms, privacy and credits</a></p>
+</footer>
+</div>
+</body>
+</html>

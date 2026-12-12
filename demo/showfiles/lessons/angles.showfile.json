@@ -1,0 +1,327 @@
+{
+ "name": "Six angles",
+ "bpm": 120,
+ "fixtures": [
+  {
+   "id": 0,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front (flat)",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 1,
+   "channelNumber": 1,
+   "position": {
+    "x": 0,
+    "y": -7,
+    "z": 3.5
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    128,
+    0,
+    221,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Front 45",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 15,
+   "channelNumber": 2,
+   "position": {
+    "x": -7,
+    "y": -7,
+    "z": 10
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    142,
+    0,
+    195,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Side",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 29,
+   "channelNumber": 3,
+   "position": {
+    "x": -13,
+    "y": 5,
+    "z": 5
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    170,
+    0,
+    215,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Back",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 43,
+   "channelNumber": 4,
+   "position": {
+    "x": 0,
+    "y": 12,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    213,
+    0,
+    185,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Top",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 57,
+   "channelNumber": 5,
+   "position": {
+    "x": 0,
+    "y": 5,
+    "z": 8
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 5,
+   "manufacturer": "martin",
+   "model": "mac-aura",
+   "mode": "Standard",
+   "category": "Moving Head",
+   "name": "Foot",
+   "lightType": "mover",
+   "universe": 0,
+   "chStart": 71,
+   "channelNumber": 6,
+   "position": {
+    "x": 0,
+    "y": -0.6,
+    "z": 1
+   },
+   "rotation": {
+    "x": 179,
+    "y": 0,
+    "z": 0
+   },
+   "aim": {
+    "x": 0,
+    "y": 5,
+    "z": 2.5
+   },
+   "dmx": [
+    22,
+    0,
+    230,
+    128,
+    0,
+    243,
+    0,
+    0,
+    0,
+    255,
+    255,
+    255,
+    0,
+    0
+   ]
+  }
+ ],
+ "universes": [
+  {
+   "id": 0,
+   "name": "Universe 1",
+   "color": "#4dd6c4",
+   "fixtures": [
+    {
+     "id": 0
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    },
+    {
+     "id": 3
+    },
+    {
+     "id": 4
+    },
+    {
+     "id": 5
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "visualizer": {
+  "globalFoggingState": 1,
+  "globalFoggingDensity": 20,
+  "globalFoggingTurbulences": 50,
+  "globalBrightness": 60,
+  "autoRotate": false
+ },
+ "selectedOutputs": [],
+ "lightlab": {
+  "cues": [],
+  "soundtrack": [],
+  "stage": {
+   "type": "proscenium",
+   "size": "medium",
+   "ref": {
+    "person": false,
+    "personV": null,
+    "people": [
+     {
+      "position": [
+       0,
+       5,
+       0.9
+      ],
+      "visible": true,
+      "rotZ": 0,
+      "v": 0
+     }
+    ],
+    "blocks": [],
+    "walls": [],
+    "props": []
+   }
+  }
+ }
+}

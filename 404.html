@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<script src="/static-404.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nothing here — Limelight</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/wide.css">
+<script src="/wide.js"></script>
+<script src="/theme-chip.js"></script>
+<script src="/arrival.js"></script>
+<style>
+  
+  .corner{position:absolute;top:14px;right:16px}
+  .wrap{max-width:900px;margin:0 auto;padding:11vh 20px 40px;text-align:center}
+  .code{font:600 12px/1 roboto-medium,sans-serif;letter-spacing:.42em;
+        text-transform:uppercase;color:var(--secondary-light-alt);margin-bottom:10px}
+
+  .blackout{
+    margin:0 0 6px;
+    
+    font:700 min(12vw,128px)/1 roboto-bold,roboto-medium,sans-serif;
+    letter-spacing:.055em;
+    white-space:nowrap;
+    text-transform:uppercase;
+    color:#fff;
+    animation:blackout 3.4s cubic-bezier(.6,0,.35,1) 0.35s forwards;
+  }
+  
+  @keyframes blackout{
+    0%   {color:#fff; text-shadow:0 0 42px rgba(255,255,255,.55),0 0 110px rgba(226,176,74,.30)}
+    38%  {color:#fff; text-shadow:0 0 42px rgba(255,255,255,.55),0 0 110px rgba(226,176,74,.30)}
+    62%  {color:#8d8f88; text-shadow:0 0 16px rgba(226,176,74,.18)}
+    100% {color:#20231e; text-shadow:none}
+  }
+  
+  @media (prefers-reduced-motion:reduce){
+    .blackout{animation:none;color:#20231e;text-shadow:none}
+  }
+
+  .blackout{--lit:#fff;--out:#20231e;--glow:255,255,255;--halo:226,176,74}
+  :root[data-theme="light"] .blackout{--lit:#0B1310;--out:#cbd5cf;--glow:226,176,74;--halo:226,176,74}
+  .blackout.is-synced{
+    animation:none;
+    color:color-mix(in srgb,var(--lit) calc(var(--level,1)*100%),var(--out));
+    text-shadow:0 0 calc(42px*var(--level,1)) rgba(var(--glow),calc(.55*var(--level,1))),
+                0 0 calc(110px*var(--level,1)) rgba(var(--halo),calc(.30*var(--level,1)));
+    transition:color 1s linear,text-shadow 1s linear;
+  }
+  
+  @media (prefers-reduced-motion:reduce){
+    .blackout.is-synced{transition:none}
+  }
+  :root[data-theme="light"] .blackout{animation-name:blackout-light}
+  @keyframes blackout-light{
+    0%   {color:#0B1310; text-shadow:0 0 42px rgba(226,176,74,.45)}
+    38%  {color:#0B1310; text-shadow:0 0 42px rgba(226,176,74,.45)}
+    62%  {color:#7d857f; text-shadow:none}
+    100% {color:#cbd5cf; text-shadow:none}
+  }
+
+  h1{font-size:23px;line-height:1.25;margin:14px 0 10px}
+  p{margin:0 0 10px;color:var(--secondary-lighter)}
+  .path{font:400 13.5px/1.4 roboto-regular,sans-serif;
+        color:var(--accent-gold);overflow-wrap:anywhere}
+  .go{margin-top:26px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  
+  .go_home{min-width:220px;min-height:56px;padding:0 36px;font-size:20px}
+  .count{margin-top:16px;font-size:12.5px;color:var(--secondary-light-alt)}
+</style>
+<script src="/visits.js" defer></script>
+</head>
+<body>
+<div class="corner"><span data-theme-chip></span></div>
+<div class="wrap">
+  <div class="code">Error 404</div>
+  <div class="blackout" id="blackout">Blackout</div>
+  <h1>There's nothing patched here.</h1>
+  <p>The address <span class="path" id="path"></span> doesn't exist.</p>
+  <div class="go">
+    <a class="ll-btn ll-btn-lg is-on go_home" href="/">Go Home</a>
+  </div>
+  <p class="count" id="count"></p>
+</div>
+<script src="/404.js"></script>
+</body>
+</html>

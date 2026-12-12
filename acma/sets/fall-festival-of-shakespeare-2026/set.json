@@ -1,0 +1,17 @@
+{
+  "title": "Fall Festival of Shakespeare 2026",
+  "unitsPerFoot": 120,
+  "parts": [
+    { "name": "Platforms", "label": "Platforms", "color": "#c9a77c" },
+    { "name": "Escape stair", "label": "Escape stair", "color": "#b38f63", "toggle": true },
+    { "name": "Facing", "label": "Facing", "color": "#5b549e", "toggle": true },
+    { "name": "Railings", "label": "Railings", "color": "#4c535c", "toggle": true }
+  ],
+  "views": {
+    "3d":    { "label": "3D",         "pos": [-1650, -2350, 1750], "target": [0, 300, 380] },
+    "front": { "label": "Front",      "pos": [0, -4100, 520],      "target": [0, 300, 520] },
+    "top":   { "label": "Top",        "pos": [0, 299, 6200],       "target": [0, 300, 0] },
+    "under": { "label": "Underneath", "pos": [250, -1700, 160],    "target": [0, 400, 520] }
+  },
+  "grid": { "size": 4800, "divisions": 40, "center": [0, 300] }
+}

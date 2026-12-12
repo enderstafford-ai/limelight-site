@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "I-Cue on ColorSource Spot",
+  "categories": ["Moving Head"],
+  "meta": {
+    "authors": ["From the Rosco I-Cue manual and ETC's ColorSource Spot profile"],
+    "createDate": "2026-10-06",
+    "lastModifyDate": "2026-10-06"
+  },
+  "comment": "A Rosco I-Cue Intelligent Mirror bolted to an ETC ColorSource Spot, as ACMA's Eos patches them: two parts on one channel number (a 'ColorSource SPOT 5ch' plus an 'I Cue 16B' or 'I Cue 8B'). The app treats the pair as one light. The SPOT's 5 channels (intensity, red, green, blue, strobe) come first, then the mirror's pan and tilt. The mirror only moves the beam: 230 degrees of pan and 57.3 degrees of tilt. It cannot zoom; the barrel on the spot is fixed.",
+  "links": {
+    "manual": [
+      "https://www.rosco.com/sites/default/files/content/resource/2016-08/I-Cue_Manual.pdf",
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737494635"
+    ],
+    "productPage": ["https://github.com/mcallegari/qlcplus/blob/master/resources/fixtures/Rosco/Rosco-I-Cue.qxf"]
+  },
+  "physical": {
+    "power": 147,
+    "DMXconnector": "5-pin",
+    "bulb": { "type": "60 Lumileds LUXEON Rebel LED", "colorTemperature": 5600, "lumens": 6932 },
+    "lens": { "name": "26 degree barrel", "degreesMinMax": [26, 26] }
+  },
+  "availableChannels": {
+    "Intensity": { "capability": { "type": "Intensity" } },
+    "Red": { "capability": { "type": "ColorIntensity", "color": "Red" } },
+    "Green": { "capability": { "type": "ColorIntensity", "color": "Green" } },
+    "Blue": { "capability": { "type": "ColorIntensity", "color": "Blue" } },
+    "Strobe": {
+      "capabilities": [
+        { "dmxRange": [0, 0], "type": "NoFunction" },
+        { "dmxRange": [1, 254], "type": "ShutterStrobe", "shutterEffect": "Strobe", "speedStart": "1Hz", "speedEnd": "33Hz" },
+        { "dmxRange": [255, 255], "type": "NoFunction" }
+      ]
+    },
+    "Pan": {
+      "fineChannelAliases": ["Pan fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Pan", "angleStart": "0deg", "angleEnd": "230deg" }
+    },
+    "Tilt": {
+      "fineChannelAliases": ["Tilt fine"],
+      "defaultValue": "50%",
+      "capability": { "type": "Tilt", "angleStart": "0deg", "angleEnd": "57.3deg" }
+    }
+  },
+  "modes": [
+    {
+      "name": "Spot 5ch + I Cue 16B",
+      "shortName": "9ch",
+      "channels": ["Intensity", "Red", "Green", "Blue", "Strobe", "Pan", "Pan fine", "Tilt", "Tilt fine"]
+    },
+    {
+      "name": "Spot 5ch + I Cue 8B",
+      "shortName": "7ch",
+      "channels": ["Intensity", "Red", "Green", "Blue", "Strobe", "Pan", "Tilt"]
+    }
+  ]
+}

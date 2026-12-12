@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Limelight: Free Stage Lighting Course for Theater Class</title>
+<meta name="description" content="Free stage lighting simulator for theater classes. Hang a 3D light plot, record cues and run them with ETC Eos style commands.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Limelight">
+<meta property="og:title" content="Limelight: Free Stage Lighting Course for Theater Class">
+<meta property="og:description" content="Free stage lighting simulator for theater classes. Hang a 3D light plot, record cues and run them with ETC Eos style commands.">
+<meta property="og:url" content="https://limelight.show/">
+<meta property="og:image" content="https://limelight.show/intro/img/hero.png">
+<meta property="og:image:width" content="1700">
+<meta property="og:image:height" content="1062">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://limelight.show/">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+
+<link rel="preload" href="/fonts/Roboto/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Roboto/Roboto-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://limelight.show/#home",
+   "url": "https://limelight.show/",
+   "name": "Limelight: Free Stage Lighting Course for Theater Class",
+   "description": "Free stage lighting simulator for theater classes. Hang a 3D light plot, record cues and run them with ETC Eos style commands.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://limelight.show/#website"
+   },
+   "about": {
+    "@id": "https://limelight.show/#app"
+   },
+   "publisher": {
+    "@id": "https://limelight.show/#org"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://limelight.show/#website",
+   "url": "https://limelight.show/",
+   "name": "Limelight",
+   "description": "Free stage lighting simulator for theater classes. Hang a 3D light plot, record cues and run them with ETC Eos style commands.",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://limelight.show/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://limelight.show/#org",
+   "name": "Limelight",
+   "url": "https://limelight.show/",
+   "logo": "https://limelight.show/images/limelight-tab-l.png",
+   "email": "support@limelight.show",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "customer support",
+     "email": "support@limelight.show",
+     "url": "https://limelight.show/contact",
+     "availableLanguage": "English"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://limelight.show/#app",
+   "publisher": {
+    "@id": "https://limelight.show/#org"
+   },
+   "name": "Limelight",
+   "alternateName": [
+    "LightLab",
+    "Light Lab",
+    "Limelight Learn"
+   ],
+   "keywords": "stage lighting simulator, lighting design practice for students, theater class, works on Chromebooks, no account, free, light plot, cues, ETC Eos",
+   "url": "https://limelight.show/lab",
+   "applicationCategory": "EducationalApplication",
+   "applicationSubCategory": "Stage lighting simulator",
+   "operatingSystem": "Web browser",
+   "browserRequirements": "Requires JavaScript and WebGL",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+   },
+   "description": "A free stage lighting simulator that runs in the browser. Hang lights on a 3D stage, aim and color them, record cues, play the show back, and run it from an ETC Eos style command line. No account, nothing to install.",
+   "featureList": [
+    "3D stage with real beams and shadows",
+    "Record cues and play them back with GO and BACK",
+    "ETC Eos style command line (1 Thru 8 At 50)",
+    "Phone viewer for showing a look",
+    "Light and dark mode"
+   ],
+   "screenshot": "https://limelight.show/intro/img/hero.png",
+   "image": "https://limelight.show/intro/img/hero.png",
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://limelight.show/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to install anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It's a web page, so there's nothing to install or update. If your school filters websites, IT may need to allow limelight.show."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Open it and start."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it cost anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It's free. No card, no trial."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do my shows get saved?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nowhere, unless you save. Press Save and pick a show file, a text file with a setup code, or just copy the code. Any of them brings the whole show back. The browser only keeps work you haven't saved, for up to 7 days, on that computer, so it can offer it back if the page closes. Your show is never uploaded."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many lights can it handle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 32 lights in the browser, which is plenty for a school stage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on a phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There's a viewer for showing somebody: the stage, a fader, a color wheel and the cue buttons. Paste a setup code from your computer and your show opens on the phone. Designing happens on a computer."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!--
+  EVERY PATH ON THIS PAGE IS ABSOLUTE, and that is not a style choice.
+
+  Vercel serves this page at BOTH /intro and /intro/ with a 200 and no
+  redirect between them. At /intro — which is what anyone actually
+  types — a relative "img/hero.png" resolves to /img/hero.png and a
+  relative "demo.js" to /demo.js. Both 404. The stylesheet and the
+  theme chip were already absolute, so the page came up looking
+  perfectly normal with every image missing and the script never
+  running at all:
+
+    "No color wheel, no images, and still just a black screen. The
+     lights are still unselected... None of the images in the site are
+     there still."
+
+  A dead <script> is invisible, so this reads as the feature being
+  broken rather than the URL being one character short. Never use a
+  relative path here. There is a test: tests/standalone-pages.test.mjs
+-->
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/loading-bar.css">
+<script src="/loading-bar.js"></script>
+<link rel="stylesheet" href="/ll-arrow.css">
+<link rel="stylesheet" href="/wide.css">
+<link rel="stylesheet" href="/motion.css">
+<link rel="stylesheet" href="/intro/scroll.css">
+<script src="/wide.js"></script>
+<script src="/motion.js" defer></script>
+<script src="/theme-chip.js"></script>
+<script src="/arrival.js"></script>
+<style>
+  
+  :root{
+    --bg:var(--primary-dark); --panel:var(--card);
+    --panel2:var(--primary-light-alt); --line:var(--primary-lighter-alt);
+    --ink:var(--ink-strong); --dim:var(--secondary-lighter);
+    --faint:var(--secondary-light-alt);
+    --green:var(--accent-sea-green); --blue:var(--accent-blue); --gold:var(--accent-gold);
+  }
+  *{box-sizing:border-box;margin:0}
+  img{height:auto}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .beams{height:6px;background:linear-gradient(90deg,transparent 0%,rgba(79,191,135,.9) 14%,
+    transparent 26%,rgba(91,169,230,.9) 42%,transparent 54%,rgba(232,180,74,.9) 70%,
+    transparent 82%,rgba(224,115,95,.9) 94%,transparent 100%);filter:blur(1px)}
+
+  nav{display:flex;align-items:center;justify-content:space-between;gap:14px;
+      padding:16px 0;flex-wrap:wrap}
+  .nav_right{display:flex;align-items:center;gap:10px}
+  .brand{font:300 17px/1.2 roboto-regular,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+  .brand_row{display:flex;align-items:center;gap:10px}
+
+  header.hero{padding:54px 0 30px;text-align:center;position:relative}
+  
+  .hero_mark{position:relative;width:min(440px,82%);aspect-ratio:4401/1114;margin:0 auto 28px}
+  .hero_mark svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .hm_letters path{fill:#fff}
+  :root[data-theme="light"] .hm_letters path{fill:#1d241f}
+  .hm_colors{z-index:3}
+  header.hero > .hm_colors{position:absolute;pointer-events:none}
+  .hero_beam{position:absolute;left:0;top:0;pointer-events:none;z-index:2;overflow:hidden}
+  .hero_beam_difference{mix-blend-mode:difference}
+  .hero_beam_saturation{mix-blend-mode:saturation}
+  
+  .hero_simple{display:none}
+  @media (max-width:999px){
+    .hero_simple{display:block;width:min(560px,100%);margin:0 auto 26px}
+    .hero_simple img{display:block;width:100%;height:auto}
+    .hero_simple .is-light{display:none}
+    :root[data-theme="light"] .hero_simple .is-dark{display:none}
+    :root[data-theme="light"] .hero_simple .is-light{display:block}
+    header.hero .hero_mark, header.hero > .hm_colors, header.hero > .hero_beam{display:none}
+  }
+  h1{font:700 44px/1.15 roboto-bold,roboto-medium,sans-serif;letter-spacing:-.02em;margin-bottom:14px}
+  .tag{color:var(--dim);font:400 19px/1.6 roboto-regular,sans-serif;max-width:620px;margin:0 auto 26px}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+  .free{color:var(--faint);font:500 13.5px/1.6 roboto-regular,sans-serif}
+  .shot{margin:34px auto 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+        background:var(--panel)}
+
+  section{padding:46px 0;border-top:1px solid var(--line)}
+  h2{font:700 26px/1.25 roboto-bold,roboto-medium,sans-serif;margin-bottom:8px}
+  .lede{color:var(--dim);font:400 16px/1.65 roboto-regular,sans-serif;max-width:640px;margin-bottom:26px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+  .card h3{font:700 16px/1.35 roboto-medium,sans-serif;margin-bottom:6px;color:var(--green)}
+  .card p{color:var(--dim);font:400 14.5px/1.6 roboto-regular,sans-serif}
+
+  .split{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+         align-items:center}
+  figure{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+  figcaption{padding:9px 13px;color:var(--faint);font:500 12.5px/1.5 roboto-regular,sans-serif;
+             border-top:1px solid var(--line)}
+
+  .price{background:var(--panel);border:1px solid var(--green);border-radius:12px;
+         padding:26px;max-width:560px}
+  .price .big{font:700 34px/1.2 Roboto,sans-serif;color:var(--green);margin-bottom:6px}
+  .price p{color:var(--dim);font:400 15px/1.65 Roboto,sans-serif;margin-bottom:10px}
+  .price ul{margin:0 0 4px 18px;color:var(--dim);font:400 15px/1.7 Roboto,sans-serif}
+
+  details{background:var(--panel);border:1px solid var(--line);border-radius:9px;
+          padding:13px 16px;margin-bottom:9px}
+  
+  summary{cursor:pointer;font:700 15px/1.5 roboto-medium,sans-serif;
+          display:flex;align-items:center}
+  details p{color:var(--dim);font:400 14.5px/1.65 roboto-regular,sans-serif;margin-top:8px;padding-left:19px}
+
+  .themed .is-light{display:none}
+  [data-theme="light"] .themed .is-dark{display:none}
+  [data-theme="light"] .themed .is-light{display:block}
+  .themed img{display:block;width:100%}
+  .tool_pic{display:block;width:100%;border:1px solid var(--line);border-radius:7px;margin-bottom:12px}
+  .grid_after{margin-top:22px}
+  .lede.fine{font-size:14px;margin:22px 0 0}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 46px;color:var(--faint);
+         font:400 13.5px/1.7 roboto-regular,sans-serif}
+  footer .footer_mail{margin-top:8px;color:var(--dim);overflow-wrap:anywhere}
+  footer .footer_mail a{color:var(--ink);font-family:roboto-medium,sans-serif;text-underline-offset:3px}
+
+  
+  .pcx{position:relative;border:1px solid var(--primary-dark);border-radius:10px;
+       overflow:hidden;background:#070a06;aspect-ratio:16/9;width:100%}
+  .pcx_poster,.pcx_frame{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .pcx_poster{object-fit:cover;object-position:top center}
+  .pcx_poster.is-light{display:none}
+  [data-theme="light"] .pcx_poster.is-dark{display:none}
+  [data-theme="light"] .pcx_poster.is-light{display:block}
+  .pcx_veil{position:absolute;inset:0;display:flex;flex-direction:column;
+            align-items:center;justify-content:center;gap:12px;
+            background:rgba(7,10,6,.42);text-align:center;padding:16px}
+  
+  .pcx_note{margin:0;font:400 13px/1.5 roboto-regular,sans-serif;
+            color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+  
+  .pcx.is-live .pcx_poster,.pcx.is-live .pcx_veil{display:none}
+  
+  .pcx_load{display:none}
+  .pcx.is-starting .pcx_load{display:block}
+  .pcx.is-starting .pcx_start,.pcx.is-starting .pcx_note{visibility:hidden}
+  
+  .pcx{border-bottom-left-radius:0;border-bottom-right-radius:0}
+  .pcx_open{
+    display:flex;width:100%;box-sizing:border-box;
+    border-top-left-radius:0;border-top-right-radius:0;
+    
+    border-top:0;
+    min-height:52px;
+  }
+  @media (max-width:620px){
+    .pcx{aspect-ratio:4/3}
+  }
+  @media (max-width:560px){ h1{font-size:33px} .tag{font-size:17px} }
+  
+  .is-phone .pcx_open{display:none}
+  .is-phone .pcx{border-bottom-left-radius:10px;border-bottom-right-radius:10px}
+  
+  .beta_band{display:flex;align-items:center;gap:18px 28px;flex-wrap:wrap;margin:8px 0 34px;padding:20px 22px;border-radius:12px;
+    position:relative;overflow:hidden;background:var(--card);border:1px solid var(--primary-lighter-alt)}
+  
+  .beta_band::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,transparent 0%,rgba(79,191,135,.9) 14%,transparent 26%,rgba(91,169,230,.9) 42%,transparent 54%,rgba(232,180,74,.9) 70%,transparent 82%,rgba(224,115,95,.9) 94%,transparent 100%)}
+  .beta_text{flex:1 1 320px;min-width:0}
+  .beta_kicker{margin:0 0 4px;color:var(--accent-sea-green);font:700 12px/1.4 roboto-bold,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+  .beta_band h2{margin:0 0 6px}
+  .beta_band p{margin:0}
+  .beta_go{flex:none}
+</style>
+<script src="/visits.js" defer></script>
+
+<script src="/intro/beam.js"></script>
+<script src="/intro/scroll.js" defer></script>
+<script src="/intro/invite.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<nav aria-label="Site">
+  <span class="brand_row"><span class="brand">Limelight</span></span>
+  
+  <span class="nav_right">
+    <span class="nav_links">
+      <a class="ll-btn" href="/learn">Limelight Learn</a>
+      <a class="ll-btn" href="/lab" data-app-link data-phone-label="Lighting demo">Lighting</a>
+      <a class="ll-btn" href="/for-teachers">For teachers</a>
+    </span>
+    
+    <span data-theme-chip></span>
+  </span>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="hero_simple" aria-hidden="true"><img class="is-dark" aria-hidden="true" src="/images/brand/wordmark-simple-on-dark.svg" alt="" width="4401" height="1114"><img class="is-light" aria-hidden="true" src="/images/brand/wordmark-simple-on-light.svg" alt="" width="4401" height="1114"></div>
+  <div class="hero_mark" aria-hidden="true"><svg class="hm_letters" viewBox="0 0 4401 1114" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M3114.00 1055.50 L3108.50 1055.89 L3096.50 1055.02 L3080.50 1054.98 L3076.50 1054.74 L3072.50 1054.07 L3057.50 1050.60 L3048.50 1049.40 L3029.50 1044.78 L3018.50 1041.13 L3007.50 1037.83 L2999.50 1034.94 L2992.50 1032.10 L2967.50 1020.08 L2960.50 1016.31 L2936.50 1000.65 L2932.50 997.62 L2929.02 994.50 L2915.00 980.50 L2912.10 977.50 L2910.48 975.50 L2909.50 973.92 L2908.90 972.50 L2908.25 969.50 L2908.37 966.50 L2909.24 963.50 L2910.27 961.50 L2911.61 959.50 L2931.00 933.50 L2938.50 923.12 L2943.66 916.50 L2962.17 891.50 L2963.82 889.50 L2965.50 888.02 L2967.50 886.92 L2969.50 886.44 L2970.50 886.37 L2972.50 886.60 L2974.50 887.28 L2976.53 888.50 L2979.50 891.00 L2993.50 903.95 L2997.50 907.30 L3023.50 925.06 L3031.50 929.36 L3040.50 933.37 L3043.50 934.48 L3053.50 937.63 L3057.50 938.67 L3065.50 940.29 L3078.50 943.40 L3081.50 943.81 L3087.50 944.00 L3123.50 943.89 L3127.50 943.44 L3131.50 942.70 L3146.50 939.30 L3151.50 937.75 L3161.50 934.06 L3165.50 932.32 L3170.60 929.50 L3179.50 923.30 L3185.75 918.50 L3190.18 914.50 L3197.50 907.05 L3201.30 902.50 L3207.50 893.47 L3211.44 886.50 L3215.52 877.50 L3217.13 873.50 L3221.22 859.50 L3222.56 853.50 L3223.33 843.50 L3225.89 816.50 L3225.93 812.50 L3225.40 809.50 L3224.50 807.75 L3223.50 806.69 L3222.50 806.02 L3221.50 805.65 L3219.50 805.29 L3217.50 805.37 L3214.50 806.28 L3211.50 808.13 L3202.50 815.39 L3190.50 824.17 L3178.50 831.20 L3174.50 833.20 L3161.50 838.71 L3148.22 843.50 L3142.50 845.22 L3136.50 846.74 L3129.50 848.22 L3124.50 849.19 L3118.50 849.89 L3083.50 850.00 L3075.50 849.67 L3066.50 848.77 L3062.50 848.19 L3052.50 846.11 L3048.50 845.37 L3043.50 844.74 L3038.50 843.63 L3022.50 839.00 L3019.50 837.90 L3013.50 835.24 L3000.50 829.00 L2992.50 824.52 L2984.50 819.56 L2975.50 813.30 L2969.50 808.80 L2960.50 801.57 L2957.50 798.90 L2948.50 790.17 L2941.50 782.74 L2930.30 769.50 L2922.50 759.29 L2919.06 754.50 L2915.50 748.61 L2906.50 732.15 L2903.64 726.50 L2899.50 717.27 L2895.37 707.50 L2890.15 693.50 L2887.70 685.50 L2885.00 677.50 L2883.06 668.50 L2879.74 656.50 L2878.44 646.50 L2875.93 635.50 L2875.41 632.50 L2874.33 620.50 L2873.74 611.50 L2872.23 600.50 L2871.98 596.50 L2871.89 524.50 L2873.44 517.50 L2874.02 515.50 L2874.56 514.50 L2875.37 500.50 L2876.60 493.50 L2879.17 481.50 L2880.48 473.50 L2883.48 462.50 L2885.98 451.50 L2888.44 444.50 L2890.56 437.50 L2895.87 422.50 L2903.44 405.50 L2909.96 392.50 L2916.10 381.50 L2922.13 372.50 L2933.66 356.50 L2946.10 342.50 L2955.02 333.50 L2958.26 330.50 L2964.50 325.30 L2976.50 316.43 L2984.50 311.24 L2996.62 304.50 L3006.50 299.76 L3018.50 295.06 L3029.50 291.26 L3044.50 286.60 L3049.50 285.44 L3058.50 284.63 L3072.50 282.26 L3076.50 282.02 L3083.50 281.95 L3095.50 281.05 L3106.50 281.89 L3116.50 282.33 L3122.50 283.19 L3130.50 284.70 L3138.50 285.26 L3143.50 286.21 L3158.50 290.83 L3172.50 296.16 L3180.50 299.64 L3188.00 303.50 L3193.50 306.69 L3204.50 313.80 L3207.50 316.16 L3224.50 330.66 L3227.50 332.20 L3229.50 332.60 L3231.50 332.44 L3233.50 331.67 L3234.88 330.50 L3236.06 328.50 L3236.63 326.50 L3236.93 324.50 L3237.44 318.50 L3238.67 309.50 L3239.19 301.50 L3239.75 298.50 L3241.09 295.50 L3242.50 293.83 L3244.38 292.50 L3246.50 291.64 L3248.50 291.22 L3254.50 291.00 L3359.50 291.00 L3364.50 291.15 L3367.50 291.72 L3369.50 292.61 L3370.50 293.29 L3371.71 294.50 L3372.50 295.69 L3373.28 297.50 L3373.57 300.50 L3373.00 308.50 L3373.00 838.50 L3372.28 844.50 L3371.11 849.50 L3370.89 857.50 L3370.26 862.50 L3368.41 870.50 L3365.25 887.50 L3361.48 900.50 L3356.60 914.50 L3354.50 919.91 L3351.92 925.50 L3345.00 938.50 L3339.96 947.50 L3338.09 950.50 L3324.22 969.50 L3322.66 971.50 L3319.50 974.97 L3301.50 992.81 L3291.50 1000.78 L3278.50 1010.48 L3275.53 1012.50 L3253.50 1025.12 L3243.50 1030.21 L3219.50 1039.52 L3202.50 1044.33 L3194.50 1046.00 L3186.50 1048.40 L3181.50 1049.56 L3171.50 1050.34 L3145.50 1054.63 L3140.50 1054.98 L3120.50 1055.02 L3114.00 1055.50ZM4276.00 851.50 L4269.50 851.98 L4229.50 851.98 L4224.50 851.63 L4215.50 850.22 L4210.50 849.63 L4201.50 847.60 L4192.50 845.93 L4188.50 844.78 L4180.50 842.06 L4175.50 840.06 L4167.62 836.50 L4156.50 830.92 L4152.66 828.50 L4145.50 823.30 L4140.50 819.52 L4137.50 816.90 L4133.50 812.97 L4129.33 808.50 L4126.50 805.18 L4123.04 800.50 L4114.73 787.50 L4112.00 782.50 L4110.50 779.18 L4104.29 763.50 L4099.87 747.50 L4098.89 743.50 L4098.19 739.50 L4097.44 733.50 L4095.33 723.38 L4095.02 718.50 L4095.00 409.50 L4094.73 404.50 L4093.57 401.50 L4092.50 400.11 L4090.50 398.81 L4088.50 398.25 L4084.50 398.00 L4053.50 397.98 L4040.50 397.02 L4024.50 396.96 L4021.50 396.63 L4019.50 395.96 L4017.50 394.58 L4016.57 393.50 L4015.30 390.50 L4015.00 386.50 L4015.00 305.50 L4015.21 300.60 L4015.79 298.50 L4016.12 297.92 L4017.29 296.53 L4018.50 295.62 L4019.50 295.04 L4021.50 294.37 L4024.50 294.04 L4027.50 294.00 L4085.50 293.93 L4088.50 293.52 L4090.50 292.83 L4092.47 291.50 L4093.50 290.23 L4094.60 287.50 L4095.00 283.50 L4095.08 166.50 L4095.28 164.50 L4095.90 162.50 L4097.50 160.18 L4099.50 158.57 L4102.50 157.48 L4107.50 157.02 L4140.50 157.00 L4145.50 157.11 L4156.50 157.98 L4232.50 158.02 L4234.50 158.11 L4236.50 158.48 L4238.50 159.34 L4239.89 160.50 L4241.10 162.50 L4241.75 164.50 L4241.96 166.50 L4242.00 284.50 L4242.27 288.50 L4242.55 289.50 L4243.50 291.25 L4244.75 292.50 L4246.50 293.39 L4248.50 293.81 L4250.50 293.98 L4323.50 294.00 L4328.50 294.15 L4330.56 294.50 L4332.87 295.50 L4334.50 297.13 L4335.63 299.50 L4336.00 303.50 L4335.99 388.50 L4335.75 392.08 L4334.89 394.50 L4333.93 395.50 L4331.50 397.04 L4329.50 397.67 L4327.50 397.93 L4251.50 398.00 L4248.50 398.15 L4245.50 398.93 L4244.50 399.58 L4243.58 400.50 L4242.93 401.50 L4242.56 402.50 L4241.75 406.50 L4241.00 415.50 L4241.00 692.50 L4241.23 694.50 L4242.00 697.50 L4242.67 699.43 L4242.89 699.50 L4244.33 702.50 L4245.98 708.50 L4247.12 711.50 L4248.64 714.50 L4250.61 717.50 L4253.50 720.83 L4257.50 724.30 L4261.50 727.19 L4265.82 729.50 L4270.50 731.07 L4281.50 733.67 L4297.50 734.89 L4301.50 734.89 L4311.50 734.05 L4320.50 733.89 L4323.50 733.63 L4331.50 732.37 L4334.50 732.37 L4336.50 732.81 L4337.50 733.26 L4339.03 734.50 L4340.29 736.50 L4340.64 737.50 L4340.94 739.50 L4341.01 789.50 L4341.19 793.50 L4341.93 799.50 L4342.00 801.50 L4342.00 828.50 L4341.74 832.50 L4341.29 834.50 L4340.43 836.50 L4339.50 837.86 L4337.76 839.50 L4336.50 840.35 L4334.50 841.28 L4331.50 842.25 L4326.50 843.40 L4317.50 845.85 L4296.50 849.74 L4276.00 851.50ZM2059.62 847.50 L2054.50 847.95 L2050.50 848.00 L2016.50 847.98 L2011.50 847.67 L1995.50 845.34 L1984.50 844.74 L1981.50 844.30 L1962.50 840.15 L1950.50 837.06 L1941.50 834.10 L1935.50 831.83 L1921.50 827.02 L1903.50 818.68 L1892.50 812.80 L1876.50 803.10 L1872.50 800.39 L1858.50 790.00 L1854.16 786.50 L1844.50 777.81 L1836.50 769.97 L1833.30 766.50 L1824.50 755.97 L1815.52 744.50 L1807.50 732.91 L1801.60 723.50 L1798.23 717.50 L1791.33 704.50 L1783.40 686.50 L1781.10 680.50 L1775.02 662.50 L1773.60 657.50 L1768.70 634.50 L1766.48 620.50 L1765.67 609.50 L1764.33 600.50 L1764.05 596.50 L1764.00 527.50 L1765.32 520.50 L1765.86 518.50 L1766.08 518.38 L1766.78 516.50 L1768.67 502.50 L1770.44 493.50 L1771.89 484.50 L1774.90 471.50 L1782.26 447.50 L1784.44 441.50 L1790.16 427.50 L1794.24 418.50 L1803.00 401.50 L1807.06 394.50 L1816.04 380.50 L1820.39 374.50 L1831.50 360.26 L1850.50 340.77 L1861.50 331.11 L1866.50 327.16 L1877.34 319.50 L1888.50 312.48 L1895.50 308.68 L1908.04 302.50 L1914.50 299.56 L1920.50 297.21 L1937.50 291.29 L1953.50 287.22 L1969.50 283.60 L1980.50 282.33 L1991.50 280.26 L1998.50 280.00 L2043.50 280.00 L2051.50 280.34 L2065.50 282.74 L2073.50 283.26 L2076.50 283.74 L2103.50 290.70 L2108.50 292.25 L2125.50 298.48 L2132.50 301.72 L2142.50 306.68 L2161.50 318.06 L2169.00 323.50 L2180.50 332.48 L2184.98 336.50 L2192.80 344.50 L2201.57 354.50 L2213.48 369.50 L2221.50 381.80 L2226.77 390.50 L2228.92 394.50 L2235.24 407.50 L2237.52 412.50 L2244.44 430.50 L2247.48 439.50 L2251.70 454.50 L2254.52 465.50 L2255.67 473.50 L2257.41 481.50 L2259.74 495.50 L2260.48 503.50 L2261.52 510.50 L2261.89 514.50 L2262.00 534.50 L2263.00 549.50 L2262.98 600.50 L2262.74 603.50 L2262.11 605.50 L2261.62 606.31 L2260.50 607.63 L2259.50 608.43 L2257.50 609.36 L2255.50 609.81 L2250.50 610.00 L1925.50 610.00 L1921.50 610.29 L1919.50 610.93 L1918.50 611.58 L1917.58 612.50 L1916.93 613.50 L1916.15 616.50 L1916.04 618.50 L1916.22 621.50 L1916.89 625.50 L1918.81 634.50 L1920.79 641.50 L1924.33 650.50 L1930.50 664.54 L1934.19 671.50 L1937.57 676.50 L1944.00 685.50 L1947.50 689.95 L1951.50 694.12 L1962.36 704.50 L1967.50 708.35 L1980.50 716.56 L1987.50 720.56 L1994.50 724.02 L2005.50 727.81 L2016.50 730.70 L2020.50 731.56 L2024.50 731.95 L2033.50 732.11 L2044.50 732.98 L2052.50 732.95 L2062.50 732.11 L2071.50 731.70 L2073.50 731.40 L2092.50 727.17 L2102.44 724.50 L2108.15 722.50 L2122.50 716.52 L2133.50 711.12 L2144.50 704.00 L2150.50 699.66 L2160.50 690.90 L2171.50 679.78 L2173.00 678.50 L2174.50 677.52 L2176.50 676.67 L2179.50 676.33 L2181.50 676.60 L2183.50 677.31 L2185.50 678.52 L2187.50 680.28 L2204.50 698.84 L2212.90 707.50 L2219.10 714.50 L2236.90 733.50 L2244.57 742.50 L2246.10 745.50 L2246.70 748.50 L2246.48 751.50 L2245.48 754.50 L2244.31 756.50 L2242.02 759.50 L2236.50 765.74 L2229.12 773.50 L2218.50 783.81 L2204.50 796.02 L2201.35 798.50 L2193.50 804.09 L2189.80 806.50 L2173.50 816.10 L2169.50 818.24 L2152.50 826.32 L2145.50 829.25 L2129.50 834.63 L2121.50 836.98 L2109.50 840.15 L2101.50 841.59 L2088.50 844.40 L2085.50 844.81 L2076.50 845.33 L2067.50 846.33 L2059.62 847.50ZM3950.56 841.50 L3947.50 841.93 L3943.50 842.00 L3819.50 841.98 L3815.50 841.63 L3812.50 840.65 L3810.82 839.50 L3809.06 837.50 L3808.29 835.42 L3808.15 834.50 L3808.00 830.50 L3808.00 474.50 L3807.74 469.50 L3807.17 465.50 L3805.63 458.50 L3802.63 447.50 L3801.21 443.50 L3799.44 439.50 L3796.23 433.50 L3792.98 428.50 L3787.66 421.50 L3784.50 418.24 L3779.50 414.35 L3773.50 410.31 L3769.50 408.00 L3763.50 405.40 L3751.50 401.41 L3748.50 400.63 L3737.50 399.33 L3732.50 399.02 L3706.50 399.02 L3701.50 399.33 L3695.50 400.07 L3692.50 400.63 L3689.50 401.44 L3680.50 404.63 L3676.50 406.29 L3670.50 409.16 L3666.27 411.50 L3659.50 415.77 L3651.50 421.48 L3646.93 425.50 L3637.66 436.50 L3634.78 440.50 L3631.92 445.50 L3630.71 448.50 L3629.89 451.50 L3629.17 455.50 L3629.00 460.50 L3629.00 824.50 L3628.17 833.50 L3627.64 835.50 L3626.75 837.50 L3626.03 838.50 L3624.87 839.50 L3622.69 840.50 L3620.50 840.89 L3616.50 841.00 L3490.50 840.98 L3487.50 840.63 L3485.50 839.98 L3483.64 838.50 L3482.93 837.50 L3482.07 835.50 L3481.71 832.62 L3482.00 826.50 L3482.00 76.50 L3482.43 71.50 L3482.96 68.50 L3484.01 66.50 L3485.50 64.79 L3486.50 63.98 L3488.50 62.96 L3490.50 62.44 L3495.50 62.02 L3567.50 62.02 L3580.50 62.98 L3621.50 63.07 L3624.50 63.52 L3625.50 63.90 L3627.50 65.11 L3628.66 66.50 L3629.58 68.58 L3629.78 69.50 L3630.00 73.50 L3630.00 328.50 L3629.57 334.50 L3629.67 336.50 L3629.94 337.50 L3630.46 338.39 L3631.61 339.50 L3632.50 340.07 L3633.50 340.40 L3635.50 340.67 L3638.50 340.12 L3640.50 339.19 L3642.86 337.50 L3655.26 326.50 L3660.50 322.22 L3673.50 312.91 L3677.50 310.35 L3687.54 304.50 L3700.50 297.90 L3708.50 294.20 L3718.50 290.60 L3722.50 289.41 L3741.50 285.11 L3746.50 284.26 L3748.50 284.11 L3756.50 283.95 L3766.50 283.11 L3771.50 283.00 L3779.50 283.05 L3791.50 283.98 L3808.50 284.05 L3811.50 284.30 L3814.50 284.85 L3823.50 287.63 L3833.50 289.98 L3842.50 292.79 L3848.50 294.41 L3864.50 300.52 L3870.38 303.50 L3875.50 306.36 L3881.50 310.10 L3886.50 313.70 L3898.50 323.43 L3902.98 327.50 L3909.50 334.26 L3917.38 343.50 L3921.50 349.09 L3924.27 353.50 L3930.52 364.50 L3936.16 376.50 L3939.13 384.50 L3942.06 391.50 L3944.40 398.50 L3947.44 409.50 L3951.67 427.50 L3952.67 433.50 L3955.00 454.50 L3956.31 459.50 L3957.00 465.38 L3956.99 833.50 L3956.67 836.50 L3956.39 837.50 L3955.79 838.50 L3955.12 839.31 L3953.79 840.19 L3950.56 841.50ZM2766.57 839.50 L2764.50 839.81 L2760.50 839.98 L2746.50 839.02 L2635.50 838.98 L2633.50 838.89 L2631.50 838.52 L2629.50 837.66 L2628.50 836.89 L2627.50 835.68 L2626.59 833.50 L2626.46 830.50 L2627.00 823.50 L2627.01 300.50 L2627.29 296.58 L2628.02 294.50 L2629.50 292.69 L2630.50 291.81 L2631.50 291.22 L2633.50 290.48 L2635.50 290.15 L2638.50 290.02 L2683.50 290.00 L2688.50 290.11 L2699.50 290.98 L2765.50 291.04 L2769.00 291.50 L2771.50 292.62 L2773.62 294.62 L2774.13 295.50 L2774.76 297.50 L2775.00 301.50 L2775.00 827.50 L2774.43 832.50 L2773.17 835.50 L2770.50 837.81 L2769.50 838.43 L2766.57 839.50ZM760.57 839.50 L758.50 839.81 L754.50 839.98 L740.50 839.02 L629.50 838.98 L627.50 838.89 L625.50 838.52 L623.50 837.66 L622.50 836.89 L621.50 835.68 L620.59 833.50 L620.46 830.50 L621.00 823.50 L621.01 300.50 L621.29 296.58 L622.02 294.50 L623.50 292.69 L624.50 291.81 L625.50 291.22 L627.50 290.48 L629.50 290.15 L632.50 290.02 L677.50 290.00 L682.50 290.11 L693.50 290.98 L759.50 291.04 L763.00 291.50 L765.50 292.62 L767.62 294.62 L768.13 295.50 L768.76 297.50 L769.00 301.50 L769.00 827.50 L768.43 832.50 L767.17 835.50 L764.50 837.81 L763.50 838.43 L760.57 839.50ZM2494.08 838.50 L2491.50 838.93 L2488.50 839.00 L2360.50 838.98 L2358.50 838.81 L2356.50 838.39 L2354.50 837.31 L2353.02 835.50 L2352.60 834.50 L2352.17 832.50 L2352.00 829.50 L2352.00 74.50 L2352.52 68.50 L2353.05 65.50 L2354.50 62.96 L2355.50 61.84 L2356.50 61.11 L2358.50 60.37 L2363.50 60.00 L2491.50 60.02 L2493.50 60.11 L2495.50 60.48 L2497.50 61.34 L2498.50 62.11 L2499.50 63.32 L2500.41 65.50 L2500.54 68.50 L2500.00 75.50 L2500.00 824.50 L2499.37 831.50 L2498.75 834.08 L2497.50 836.25 L2496.50 837.31 L2495.50 837.98 L2494.08 838.50ZM1666.56 835.50 L1663.50 835.93 L1656.50 836.00 L1651.50 835.89 L1640.50 835.02 L1534.50 834.98 L1531.50 834.71 L1529.50 834.13 L1527.50 832.89 L1526.35 831.50 L1525.42 829.40 L1525.24 828.50 L1525.00 824.50 L1525.00 455.50 L1524.67 449.62 L1523.48 445.50 L1519.75 434.50 L1518.50 431.46 L1516.35 427.50 L1513.50 423.24 L1505.57 413.50 L1501.88 409.50 L1498.50 406.57 L1493.50 403.20 L1488.45 400.50 L1484.50 399.02 L1472.50 395.22 L1468.50 394.33 L1459.50 393.74 L1450.50 392.37 L1445.50 392.02 L1438.50 392.26 L1429.50 393.63 L1421.50 394.22 L1418.50 394.75 L1415.50 395.67 L1403.55 400.50 L1397.50 403.36 L1393.50 405.73 L1384.50 412.02 L1379.50 416.10 L1367.50 428.16 L1363.39 433.50 L1359.68 439.50 L1355.88 446.50 L1354.44 450.50 L1354.14 452.50 L1354.00 455.50 L1354.00 824.50 L1353.83 827.50 L1353.22 829.50 L1352.62 830.39 L1350.50 832.07 L1348.50 832.71 L1344.50 833.00 L1217.50 833.00 L1213.50 832.71 L1211.50 832.07 L1210.50 831.42 L1209.50 830.39 L1208.42 828.29 L1208.09 826.50 L1208.00 824.50 L1208.00 471.50 L1207.33 463.50 L1206.41 456.50 L1203.78 444.50 L1201.29 436.50 L1199.44 431.50 L1195.76 424.50 L1190.78 416.50 L1188.22 413.50 L1186.03 411.50 L1180.53 407.50 L1172.50 402.10 L1169.50 400.40 L1165.50 398.71 L1153.50 394.78 L1149.50 393.74 L1146.50 393.26 L1136.50 392.74 L1127.50 391.26 L1124.50 391.05 L1119.50 391.33 L1113.50 392.52 L1110.50 392.89 L1102.50 393.26 L1097.50 394.22 L1092.50 395.98 L1081.50 400.52 L1074.50 404.00 L1071.50 405.74 L1061.50 412.70 L1056.50 416.48 L1053.12 419.50 L1050.50 422.26 L1043.50 430.71 L1038.19 438.50 L1036.40 441.50 L1034.96 444.50 L1033.94 447.50 L1033.46 449.62 L1033.12 452.50 L1033.00 456.50 L1033.00 826.50 L1032.83 829.50 L1032.22 831.50 L1031.62 832.39 L1029.50 834.07 L1027.50 834.71 L1023.50 835.00 L897.50 834.98 L893.50 834.56 L891.13 833.50 L889.97 832.50 L888.77 830.50 L888.19 828.50 L888.00 825.50 L888.00 300.50 L888.61 294.50 L888.82 293.50 L889.78 291.50 L891.50 289.84 L892.50 289.16 L894.50 288.40 L897.50 288.04 L980.50 288.00 L985.50 288.15 L988.50 288.67 L991.50 289.90 L994.50 291.84 L1029.50 319.80 L1038.50 326.70 L1041.50 328.48 L1043.50 329.25 L1045.50 329.67 L1047.50 329.71 L1050.50 329.02 L1052.50 327.91 L1057.50 323.38 L1062.29 319.50 L1075.50 310.04 L1082.50 305.69 L1093.50 299.69 L1096.50 298.25 L1106.50 293.92 L1115.50 290.40 L1118.50 289.41 L1135.50 284.78 L1145.50 283.30 L1159.50 280.60 L1162.50 280.19 L1168.50 280.00 L1202.50 280.00 L1206.50 280.05 L1210.50 280.37 L1221.50 282.15 L1227.50 283.37 L1236.50 285.48 L1252.50 290.02 L1258.50 292.40 L1272.50 299.16 L1279.50 302.77 L1282.50 304.74 L1285.50 307.02 L1303.50 321.62 L1305.50 323.48 L1308.50 326.81 L1315.70 335.50 L1317.87 338.50 L1325.50 350.34 L1327.12 352.50 L1328.50 353.80 L1330.50 354.98 L1332.50 355.60 L1334.50 355.74 L1337.50 355.21 L1339.08 354.50 L1340.64 353.50 L1343.71 350.50 L1355.90 336.50 L1360.82 331.50 L1365.50 327.14 L1370.50 322.89 L1375.50 319.04 L1390.50 308.73 L1405.50 300.16 L1416.50 295.25 L1426.50 291.17 L1446.50 285.41 L1454.50 284.30 L1473.50 280.81 L1480.50 280.05 L1509.50 280.05 L1523.50 281.23 L1531.50 282.19 L1536.50 282.96 L1549.50 285.83 L1561.50 289.10 L1567.50 290.52 L1570.50 291.48 L1587.50 299.52 L1595.50 303.69 L1598.34 305.50 L1620.50 323.48 L1624.50 327.23 L1628.50 331.81 L1632.50 336.88 L1641.57 350.50 L1644.50 355.39 L1647.79 361.50 L1652.83 372.50 L1654.44 376.50 L1658.02 386.50 L1659.56 391.50 L1663.26 405.50 L1664.93 413.50 L1665.65 415.50 L1666.13 416.50 L1667.50 418.19 L1671.50 421.32 L1672.50 422.47 L1673.48 424.50 L1673.88 426.50 L1674.00 428.50 L1673.99 825.50 L1673.80 828.50 L1673.20 830.50 L1672.75 831.31 L1670.50 833.62 L1668.50 834.80 L1666.56 835.50ZM529.86 834.50 L527.50 834.89 L523.50 835.00 L272.50 835.00 L268.50 834.95 L258.50 834.11 L253.50 834.00 L72.50 834.00 L68.50 833.89 L65.50 833.32 L63.50 832.33 L61.71 830.50 L60.80 828.50 L60.57 825.50 L61.00 819.50 L61.00 109.50 L61.35 105.50 L61.82 102.50 L62.70 100.50 L63.29 99.62 L65.50 97.62 L66.50 97.04 L68.50 96.37 L72.50 96.02 L205.50 96.04 L208.50 96.33 L210.50 96.96 L211.53 97.50 L212.74 98.50 L213.52 99.50 L214.73 102.50 L215.00 106.50 L215.00 702.50 L214.61 708.50 L214.77 710.50 L215.46 712.07 L216.96 713.50 L218.50 714.27 L220.50 714.75 L223.50 714.98 L520.50 715.00 L526.50 715.22 L528.50 715.56 L530.50 716.17 L532.84 717.50 L534.50 719.27 L535.58 721.58 L535.96 724.50 L536.00 824.50 L535.80 828.50 L534.88 831.15 L533.71 832.47 L532.50 833.33 L529.86 834.50ZM3141.50 736.56 L3149.50 735.77 L3153.50 735.15 L3162.50 733.00 L3169.50 731.06 L3176.50 728.75 L3186.50 724.75 L3191.50 722.35 L3198.50 718.52 L3203.50 715.26 L3208.50 711.52 L3211.50 708.95 L3217.50 703.11 L3220.66 699.50 L3223.48 695.50 L3226.88 689.50 L3228.10 686.50 L3228.76 683.50 L3229.00 679.50 L3228.95 452.50 L3228.55 449.50 L3228.00 447.67 L3226.83 445.50 L3226.50 445.21 L3224.08 440.50 L3220.50 434.84 L3214.70 427.50 L3209.84 422.50 L3204.50 418.02 L3199.50 414.39 L3193.32 410.50 L3186.50 406.60 L3181.50 404.08 L3172.50 400.44 L3167.50 398.81 L3158.50 396.71 L3149.50 395.30 L3140.50 393.59 L3131.50 392.33 L3125.50 392.11 L3121.50 392.44 L3113.50 393.70 L3107.50 395.19 L3100.50 397.48 L3093.50 400.64 L3083.50 405.90 L3078.50 408.90 L3073.29 412.50 L3069.50 415.48 L3064.50 420.02 L3058.10 426.50 L3055.48 429.50 L3047.75 439.50 L3045.06 443.50 L3039.00 453.50 L3035.06 460.50 L3033.04 464.50 L3029.44 472.50 L3025.94 481.50 L3023.89 487.50 L3020.11 500.50 L3016.89 513.50 L3014.81 523.50 L3013.78 532.50 L3013.05 535.50 L3012.63 538.50 L3012.26 543.50 L3012.26 608.50 L3013.00 612.50 L3013.19 612.58 L3014.59 616.50 L3015.85 618.50 L3019.15 634.50 L3022.52 646.50 L3025.50 655.15 L3030.36 666.50 L3037.00 678.50 L3041.50 686.00 L3045.50 692.22 L3048.62 696.50 L3060.07 709.50 L3063.26 712.50 L3069.50 717.70 L3076.50 722.65 L3081.50 725.65 L3086.50 728.24 L3091.50 730.52 L3096.50 732.33 L3105.50 734.78 L3111.50 735.78 L3119.50 736.67 L3124.50 736.98 L3132.50 737.00 L3136.50 736.95 L3141.50 736.56ZM2113.50 514.63 L2116.50 513.90 L2118.50 512.93 L2120.12 511.50 L2121.24 509.50 L2121.75 507.50 L2122.00 504.50 L2122.00 499.50 L2121.67 493.50 L2119.44 474.50 L2117.56 465.50 L2116.52 461.50 L2113.83 453.50 L2111.87 448.50 L2109.50 443.62 L2105.52 436.50 L2100.25 428.50 L2096.50 423.64 L2092.90 419.50 L2088.93 415.50 L2085.50 412.43 L2080.50 408.30 L2076.50 405.39 L2071.50 402.20 L2067.50 399.92 L2061.50 397.02 L2057.50 395.32 L2052.50 393.60 L2047.50 392.26 L2042.50 391.11 L2037.50 390.26 L2030.50 390.00 L2012.50 390.02 L2009.50 390.19 L2006.50 390.60 L2003.50 391.26 L1993.50 393.90 L1989.50 395.25 L1982.50 398.12 L1977.62 400.50 L1970.50 404.48 L1963.50 409.25 L1953.50 417.43 L1949.50 421.32 L1942.30 429.50 L1939.91 432.50 L1936.35 437.50 L1932.48 443.50 L1928.12 451.50 L1925.33 457.50 L1923.25 462.50 L1919.75 473.50 L1918.71 477.50 L1916.89 486.50 L1915.33 496.50 L1915.04 501.50 L1915.07 505.50 L1915.33 507.50 L1915.90 509.50 L1917.11 511.50 L1918.50 512.66 L1920.50 513.52 L1922.50 513.89 L1952.50 513.98 L1965.50 513.02 L2027.50 513.00 L2032.50 513.11 L2043.50 513.98 L2068.50 514.05 L2080.50 514.98 L2108.50 514.98 L2113.50 514.63Z"/></svg><svg class="hm_colors" viewBox="0 0 4401 1114" aria-hidden="true" focusable="false"><path fill="#e2c752" d="M2118.20 518.50 L2112.50 518.98 L2076.50 518.98 L2064.50 518.05 L2039.50 517.98 L2028.50 517.11 L2023.50 517.00 L1969.50 517.02 L1956.50 517.98 L1918.50 517.89 L1916.50 517.52 L1914.27 516.50 L1913.11 515.50 L1912.50 514.68 L1911.56 512.50 L1911.07 509.50 L1911.00 498.50 L1911.33 492.50 L1911.70 489.50 L1912.89 482.50 L1914.71 473.50 L1917.89 462.50 L1919.25 458.50 L1921.33 453.50 L1924.12 447.50 L1926.73 442.50 L1932.35 433.50 L1935.91 428.50 L1938.30 425.50 L1945.50 417.32 L1947.50 415.27 L1950.58 412.50 L1957.50 406.80 L1961.50 403.78 L1966.50 400.48 L1973.62 396.50 L1978.50 394.12 L1985.50 391.25 L1989.50 389.90 L1999.50 387.26 L2004.50 386.30 L2008.50 386.02 L2037.50 386.02 L2041.50 386.26 L2046.50 387.11 L2054.50 389.04 L2057.50 389.90 L2062.50 391.71 L2071.50 395.92 L2077.50 399.44 L2082.09 402.50 L2090.74 409.50 L2094.98 413.50 L2098.50 417.26 L2104.50 424.84 L2107.65 429.50 L2111.50 435.89 L2113.96 440.50 L2116.71 446.50 L2119.56 454.50 L2121.06 459.50 L2123.44 470.50 L2125.67 489.50 L2126.00 495.50 L2126.00 508.50 L2125.56 512.50 L2124.50 514.96 L2123.09 516.50 L2121.50 517.52 L2118.20 518.50Z"/><path fill="#48b2ff" d="M3146.00 740.50 L3139.50 740.98 L3118.50 740.89 L3104.50 739.33 L3101.50 738.78 L3095.50 737.25 L3087.45 734.50 L3080.50 731.24 L3075.50 728.52 L3069.50 724.65 L3065.50 721.70 L3059.26 716.50 L3056.07 713.50 L3044.62 700.50 L3041.50 696.22 L3037.50 690.00 L3029.50 676.39 L3026.36 670.50 L3024.50 666.36 L3021.50 659.15 L3019.50 653.56 L3015.63 640.50 L3014.48 635.50 L3012.78 626.50 L3010.48 616.50 L3009.33 609.50 L3008.19 600.50 L3008.04 595.50 L3008.04 529.50 L3008.34 527.50 L3009.40 522.50 L3011.00 518.50 L3012.89 509.50 L3016.50 495.00 L3019.89 483.50 L3021.94 477.50 L3025.44 468.50 L3029.04 460.50 L3031.06 456.50 L3035.00 449.50 L3041.06 439.50 L3043.75 435.50 L3051.48 425.50 L3054.10 422.50 L3060.50 416.02 L3065.50 411.48 L3069.29 408.50 L3074.50 404.90 L3079.50 401.90 L3089.50 396.64 L3096.50 393.48 L3103.50 391.19 L3109.50 389.70 L3117.50 388.44 L3121.50 388.11 L3130.50 388.02 L3136.50 388.44 L3146.50 389.93 L3153.50 391.30 L3164.50 393.11 L3171.50 394.81 L3176.50 396.44 L3184.50 399.64 L3190.50 402.60 L3198.50 407.20 L3205.50 411.78 L3212.74 417.50 L3217.50 422.16 L3220.50 425.64 L3224.25 430.50 L3228.08 436.50 L3232.09 444.50 L3232.90 448.50 L3233.00 688.50 L3232.58 691.50 L3231.33 694.23 L3230.37 695.50 L3229.27 696.50 L3225.50 702.41 L3221.50 707.11 L3218.50 710.12 L3213.50 714.70 L3209.94 717.50 L3204.50 721.27 L3199.50 724.23 L3193.50 727.36 L3188.50 729.60 L3180.50 732.75 L3173.50 735.06 L3166.50 737.00 L3157.50 739.15 L3153.50 739.77 L3146.00 740.50Z"/><circle cx="695.9" cy="147.3" r="81.8" fill="#f282ff"/><circle cx="2700.3" cy="148.6" r="82.5" fill="#4cbe79"/></svg></div>
+  <h1>Learn stage lighting by running it.</h1>
+  <p class="tag">
+    A free stage lighting course and a free lighting tool for theater class.
+    Light a 3D stage, record cues and run the show.
+  </p>
+  <div class="cta">
+    <a class="ll-btn ll-btn-lg is-on" href="/learn">Start Limelight Learn &rarr;</a>
+    <a class="ll-btn ll-btn-lg" href="/lab" data-app-link data-phone-label="Open Limelight Demo →">Open Lighting &rarr;</a>
+  </div>
+  <p class="free">Free, with no account and nothing to install.</p>
+  <div class="shot">
+    <picture><source type="image/webp" srcset="/intro/img/hero.webp"><img src="/intro/img/hero.png" alt="Three lights up on a 3D stage, with the cue list and fixture controls around it." width="1700" height="1062" loading="eager" decoding="async" fetchpriority="high"></picture>
+  </div>
+</header>
+
+
+<section id="app-beta" class="beta_band" aria-labelledby="beta_h">
+  <div class="beta_text">
+    <p class="beta_kicker">New: the Limelight App</p>
+    <h2 id="beta_h">Run real lights from your computer.</h2>
+    <p>The same Limelight, connected to the lights in your theater. It's in beta for your computer (Mac, Windows or Chromebook): put in your email and we'll keep you updated as things progress.</p>
+  </div>
+  <a class="ll-btn ll-btn-lg is-on beta_go" href="/beta">Join the beta &rarr;</a>
+</section>
+
+
+<section id="course">
+  <h2>Limelight Learn: a free lighting course</h2>
+  <div class="split">
+    <div>
+      <p class="lede">
+        24 lessons, from what light does on a stage to hanging, color,
+        the board, cues and calling a show. Every practice screen is the
+        Limelight stage itself, right in the lesson.
+      </p>
+      <p class="lede">
+        Free, no account. Students save their progress as a short code.
+      </p>
+      <p><a class="ll-btn ll-btn-lg is-on" href="/learn">Start Limelight Learn &rarr;</a></p>
+    </div>
+    <div class="teach_shots">
+      <figure><img src="/intro/img/look-warm.jpg" alt="A bare stage in Limelight washed in warm amber light, four soft pools across the deck." width="960" height="422" loading="lazy" decoding="async"><figcaption>Warm wash</figcaption></figure>
+      <figure><img src="/intro/img/look-gobo.jpg" alt="A bare stage in Limelight with rose and teal light and a dappled gobo pattern thrown across the floor." width="960" height="422" loading="lazy" decoding="async"><figcaption>Color and a gobo</figcaption></figure>
+    </div>
+  </div>
+  <div class="grid grid_after">
+    <div class="card"><h3>Practice in the tool</h3>
+      <p>Practice screens put a light, a fader or the board in front of the
+      student, and the step ticks when they get it right.</p></div>
+    <div class="card"><h3>Made for a class</h3>
+      <p>A class code picks the lessons. Teacher notes follow the projector,
+      and Present mode puts the lesson on the big screen.</p></div>
+    <div class="card"><h3>Your theater&rsquo;s safety rules</h3>
+      <p>Tick your rules and students learn each one with the reason for it,
+      then answer questions on them.</p></div>
+    <div class="card"><h3>A final exam and a certificate</h3>
+      <p>Finish every lesson and most of the practice steps, pass one exam, and the certificate has the
+      student&rsquo;s name on it. Teachers can check that the code matches the name, date and score.</p></div>
+    <div class="card"><h3>Photos and board keys</h3>
+      <p>Pictures from real theaters, and the keys of the ETC boards
+      students will meet.</p></div>
+    <div class="card"><h3>Works on school computers</h3>
+      <p>Nothing to install. Progress travels
+      as a short code a student can keep or hand in.</p></div>
+  </div>
+</section>
+
+<section id="what">
+  <h2>Lighting: what you can do</h2>
+  <p class="lede">
+    Do what a designer does before the first cue-to-cue, with no theater,
+    ladder or board.
+  </p>
+  <div class="grid">
+    <div class="card"><h3>Hang the plot</h3>
+      <p>Front of house, the electrics, booms and anywhere else you drag a light. Give each light the
+      channel number the board uses.</p></div>
+    <div class="card"><h3>Aim and color</h3>
+      <p>Pan, tilt, zoom, edge, gobos. Pick a color off the wheel or by gel
+      number and watch the beam land on the deck.</p></div>
+    <div class="card"><h3>Record cues</h3>
+      <p>Build a look, record it, press GO. Fades run in real time, so you can
+      see whether a three-count is long enough.</p></div>
+    <div class="card"><h3>Run the show</h3>
+      <p>Press GO and the cues play in order, with BACK to step back, the way
+      a real board does.</p></div>
+    <div class="card"><h3>Set the stage</h3>
+      <p>Drop in people, risers, walls and props. Walls block light, so the
+      shadows are real.</p></div>
+    <div class="card"><h3>Show someone on your phone</h3>
+      <p>The stage, a fader, a color wheel and the cue buttons. Hand it to
+      somebody and they get it in fifteen seconds.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Works like a real console</h2>
+  <div class="split">
+    <div>
+      <p class="lede">
+        Type <strong>1 Thru 8 At 50</strong> and eight lights come up to fifty,
+        just like on an ETC Ion.
+      </p>
+      <p class="lede">
+        The commands are the ones a real board uses, so what you practiced is
+        what you type on the night.
+      </p>
+    </div>
+    <figure>
+      <picture><source type="image/webp" srcset="/intro/img/console.webp"><img src="/intro/img/console.png" alt="The command line reading 1 Thru 3 At 90 with the lights up on stage." width="1700" height="327" loading="lazy" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Light or dark mode</h2>
+  <div class="split">
+    <figure><picture><source type="image/webp" srcset="/intro/img/dark.webp"><img src="/intro/img/dark.png" alt="Limelight in dark mode." width="1700" height="1062" loading="lazy" decoding="async"></picture>
+      <figcaption>Dark, for the booth.</figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="/intro/img/light.webp"><img src="/intro/img/light.png" alt="Limelight in light mode." width="1700" height="1062" loading="lazy" decoding="async"></picture>
+      <figcaption>Light, for the classroom projector.</figcaption></figure>
+  </div>
+</section>
+
+<section id="try">
+  <h2>Lighting: try it here</h2>
+  <p class="lede" data-phone-label="Tap a light, pull the level, pick a color, press GO.">
+    Tap a light, pull the level, pick a color, press GO.
+  </p>
+
+  
+  <div class="pcx" id="pcx">
+    
+    <img class="pcx_poster is-dark" id="pcxPoster" src="/intro/img/demo-dark.jpg"
+         alt="The Limelight demo: a 3D stage with three lights, a level fader,
+              the light buttons, GO and a color wheel." width="1920" height="1080" loading="lazy" decoding="async">
+    <img class="pcx_poster is-light" src="/intro/img/demo-light.jpg" alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" decoding="async">
+    <div class="pcx_veil" id="pcxVeil">
+      <div class="pcx_load ll-loadbar-boxed ll-loadbar-dark" aria-hidden="true">
+        <p class="ll-loadbar-label">Loading…</p>
+        <div class="ll-loadbar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <button type="button" class="ll-btn ll-btn-lg is-on pcx_start" id="pcxStart">
+        Start the live demo
+      </button>
+      <p class="pcx_note"></p>
+    </div>
+    <noscript>
+      <p class="pcx_note">
+        The live demo needs JavaScript. <a href="/lab">Open Limelight</a> instead.
+      </p>
+    </noscript>
+  </div>
+  
+  <a class="ll-btn ll-btn-lg is-on pcx_open" href="/lab" data-app-link>Open the full console &rarr;</a>
+</section>
+
+<section>
+  <h2>Who it's for</h2>
+  <div class="grid">
+    <div class="card"><h3>Students</h3>
+      <p>Learn the light board and the lighting cues without waiting for the
+      theater to be free.</p></div>
+    <div class="card"><h3>Theater teachers</h3>
+      <p>A whole class can design plots at once, each in a browser tab.</p></div>
+    <div class="card"><h3>Community theater</h3>
+      <p>For the volunteer who just got handed a lighting board and a week.</p></div>
+    <div class="card"><h3>Designers</h3>
+      <p>Rough a look before load-in, and show it to the director.</p></div>
+    <div class="card"><h3>Board operators</h3>
+      <p>Learn the console and the cue list before the show instead of
+      during it.</p></div>
+    <div class="card"><h3>Stage managers</h3>
+      <p>See what every cue does before you call it, and hand the operator a
+      matching cue sheet.</p></div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <div class="faq_side">
+    <p>The short answers.</p>
+    <a class="ll-btn is-on" href="/learn">Start Limelight Learn &rarr;</a>
+  </div>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>Do I need to install anything?</summary>
+    <p>No. It's a web page, so there's nothing to install or update. If your school filters websites, IT may need to allow limelight.show.</p></details>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>Do I need an account?</summary>
+    <p>No. Open it and start.</p></details>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>Does it cost anything?</summary>
+    <p>No. It's free. No card, no trial.</p></details>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>Where do my shows get saved?</summary>
+    <p>Nowhere, unless you save. Press Save and pick a show file, a text
+    file with a setup code, or just copy the code. Any of them brings the
+    whole show back. The browser only keeps work you haven't saved, for up to 7
+    days, on that computer, so it can offer it back if the page closes.</p>
+    <p>Your show is never uploaded.</p></details>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>How many lights can it handle?</summary>
+    <p>Up to 32 lights in the browser, which is plenty for a school stage.</p></details>
+  <details><summary><span class="ll-arrow" aria-hidden="true"></span>Does it work on a phone?</summary>
+    <p>There's a viewer for showing somebody: the stage, a fader, a color wheel
+    and the cue buttons. Paste a setup code from your computer and your show
+    opens on the phone. Designing happens on a computer.</p></details>
+</section>
+</main>
+
+<footer>
+  <p><strong>Limelight</strong> is a free stage lighting course and simulator. The lighting tool was called LightLab until September 2026.</p>
+  <p style="margin-top:8px">Guides: <a href="/learn-stage-lighting/">Learn stage lighting</a> &middot; <a href="/free-lighting-console/">Free lighting console</a> &middot; <a href="/lighting-visualizer/">Lighting visualizer</a> &middot; <a href="/dmx-basics/">DMX basics</a> &middot; <a href="/theater-lighting-practice/">Theater lighting practice</a></p>
+  <p style="margin-top:8px"><a href="/lab" data-app-link data-phone-label="Open the demo">Lighting</a>
+    &middot; <a href="/for-teachers/">For teachers</a> &middot; <a href="/concert-lighting/">Concert lighting</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/legal/">Terms, privacy and credits</a></p>
+  
+  <p class="footer_mail">Rather write an email? <a href="mailto:support@limelight.show">support@limelight.show</a></p>
+</footer>
+
+</div>
+<script src="/intro/demo.js"></script>
+<script src="/moved.js"></script>
+
+<script src="/review/drawer.js" defer></script>
+</body>
+</html>

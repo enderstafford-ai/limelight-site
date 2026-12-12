@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Limelight Mix: Learn the Sound Board and EQ</title>
+<meta name="description" content="A small mixing console in your browser for learning how a sound board works, and how to use EQ: gain, filters, EQ, monitors, faders and ear training. Free, nothing to install. A teaching tool from Limelight.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/learn/callout.css">
+<link rel="stylesheet" href="/sound/sound.css">
+<link rel="stylesheet" href="/mix/mix.css">
+<link rel="stylesheet" href="/loading-bar.css">
+<script src="/loading-bar.js"></script>
+<script src="/theme-chip.js"></script>
+<script src="/width-gate.js"></script>
+<script src="/save-guard.js"></script>
+  <link rel="stylesheet" href="/ll-arrow.css">
+<script src="/visits.js" defer></script>
+</head>
+<body class="snd mx is-booting is-launch">
+<div class="snd_boot_load mx_boot_load" id="bootLoad" aria-hidden="true">
+  <p class="ll-loadbar-label" id="bootLabel">Loading Limelight Mix…</p>
+  <div class="ll-loadbar"></div>
+</div>
+<div class="snd_app mx_app" id="app">
+  <header class="snd_bar">
+    <a class="snd_cell snd_home snd_help_chip" href="/" aria-label="Home" style="border-left:0;border-right:1px solid var(--primary-dark);text-decoration:none;cursor:pointer" title="Home: back to the Limelight home page. If you have unsaved changes, it asks first."><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="fill:var(--secondary-lighter)"><path d="M12 2 1 11.6v2.2h4V21h14v-7.2h4v-2.2z"/></svg></a>
+    <nav class="snd_menus" id="menus" aria-label="Menus"></nav>
+    <div class="snd_title" id="mixTitle" title="The mix's name. Double-click to rename it. The * means there are changes you have not saved to a file.">
+      <span class="snd_title_dirty" id="dirty" title="Unsaved changes" hidden>*</span>
+      <span class="snd_title_text" id="mixName">Practice mix</span>
+    </div>
+    <span class="snd_bar_spacer"></span>
+    <div class="snd_cell snd_hh_cell"><button class="ll-btn snd_hoverhelp" id="btnHoverHelp" type="button" aria-pressed="false" data-help="Hover help: point at anything for a quick tip.
+Click to turn the tips on or off. This browser remembers."><svg class="snd_hh_ic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245.334 245.334" aria-hidden="true"><path fill-rule="evenodd" d="M0 122.667a122.667 122.667 0 1 0 245.33 0a122.667 122.667 0 1 0 -245.33 0ZM31.17 122.667a91.5 91.5 0 1 0 183 0a91.5 91.5 0 1 0 -183 0Z"/><rect x="107.58" y="109.08" width="30" height="79"/><rect x="107.58" y="57.08" width="30" height="29"/></svg>Hover help</button></div>
+    <span data-theme-chip></span>
+    <button class="snd_cell snd_help_chip" id="btnHelp" type="button" title="Help, how a sound board works, and every keyboard shortcut"><h3>?</h3></button>
+  </header>
+
+  <main class="mx_main" id="main">
+    
+    <section class="mx_sel" id="sel" aria-label="Selected channel">
+      <div class="mx_sel_id" id="selId"></div>
+      <div class="mx_eq">
+        <div class="mx_eq_bar" id="eqBar" role="toolbar" aria-label="EQ"></div>
+        <div class="mx_graph" id="graph"></div>
+        <div class="mx_bands" id="bands"></div>
+      </div>
+      <aside class="mx_side" id="side"></aside>
+    </section>
+    
+    <section class="mx_console" id="console" aria-label="Console">
+      <div class="mx_strips" id="strips"></div>
+      <div class="mx_master" id="master"></div>
+    </section>
+  </main>
+
+  <footer class="snd_foot mx_foot">
+    <div class="snd_mode" role="group" aria-label="Where the meters read" id="meterPoint"></div>
+    <span class="snd_foot_mid"><span class="snd_foot_count" id="chCount">8 channels · 2 monitor mixes</span><span class="snd_status" id="statusText" role="status" aria-live="polite"></span></span>
+    <button class="snd_foot_btn" id="btnSettings" type="button" title="Settings: meters, the EQ graph, Hover help"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.23 9.65L21.77 9.86L21.77 14.14L19.23 14.35A7.6 7.6 0 0 1 18.77 15.45L20.42 17.39L17.39 20.42L15.45 18.77A7.6 7.6 0 0 1 14.35 19.23L14.14 21.77L9.86 21.77L9.65 19.23A7.6 7.6 0 0 1 8.55 18.77L6.61 20.42L3.58 17.39L5.23 15.45A7.6 7.6 0 0 1 4.77 14.35L2.23 14.14L2.23 9.86L4.77 9.650A7.6 7.6 0 0 1 5.23 8.55L3.58 6.61L6.61 3.58L8.55 5.23A7.6 7.6 0 0 1 9.65 4.77L9.86 2.23L14.14 2.23L14.35 4.77A7.6 7.6 0 0 1 15.45 5.23L17.39 3.58L20.42 6.61L18.77 8.55A7.6 7.6 0 0 1 19.23 9.65Z M15.2 12A3.2 3.2 0 1 0 8.8 12A3.2 3.2 0 1 0 15.2 12Z" fill="currentColor" fill-rule="evenodd"/></svg></button>
+  </footer>
+</div>
+<noscript><p class="snd_noscript">Limelight Mix needs JavaScript turned on.</p></noscript>
+<script type="module" src="/mix/app.js"></script>
+
+<script src="/review/drawer.js" defer></script>
+</body>
+</html>

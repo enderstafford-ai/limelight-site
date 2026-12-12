@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contact Limelight</title>
+<meta name="description" content="Contact Limelight, the free stage lighting simulator: support@limelight.show for anything, or the form on this page.">
+<link rel="canonical" href="https://limelight.show/contact">
+<meta property="og:title" content="Contact Limelight">
+<meta property="og:description" content="A question, a glitch, an idea, a class that wants to use it, or press: write to the people who make Limelight.">
+<meta property="og:url" content="https://limelight.show/contact">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://limelight.show/intro/img/hero.png">
+<meta property="og:image:width" content="1700">
+<meta property="og:image:height" content="1062">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="contact" content="support@limelight.show">
+<meta property="og:email" content="support@limelight.show">
+<link rel="author" href="mailto:support@limelight.show">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ContactPage",
+ "@id": "https://limelight.show/contact#page",
+ "url": "https://limelight.show/contact",
+ "name": "Contact Limelight",
+ "inLanguage": "en-US",
+ "isPartOf": {"@id": "https://limelight.show/#website"},
+ "mainEntity": {
+  "@type": "Organization",
+  "@id": "https://limelight.show/#org",
+  "name": "Limelight",
+  "url": "https://limelight.show/",
+  "logo": "https://limelight.show/images/limelight-tab-l.png",
+  "email": "support@limelight.show",
+  "contactPoint": [
+   {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@limelight.show",
+    "url": "https://limelight.show/contact",
+    "availableLanguage": "English"
+   }
+  ]
+ }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/images/limelight-tab-l.svg">
+<link rel="alternate icon" href="/images/limelight-tab-l.png">
+
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="/wide.css">
+<script src="/wide.js"></script>
+<script src="/theme-chip.js"></script>
+<style>
+  
+  .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  .sr_only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  form{max-width:640px}
+  .field{display:block;margin:0 0 16px}
+  .field_l{display:block;margin:0 0 6px;color:var(--ink-strong);font:600 14px/1.4 roboto-medium,sans-serif}
+  .field_l small{color:var(--secondary-light-alt);font:400 13px/1.4 roboto-regular,sans-serif;margin-left:4px}
+  .in{display:block;width:100%;box-sizing:border-box;padding:11px 12px;border-radius:6px;
+      background:var(--primary-light);border:1px solid var(--primary-lighter);color:var(--ink-strong);
+      font:400 15px/1.45 roboto-regular,sans-serif}
+  :root[data-theme="light"] .in{background:var(--primary-lighter);border-color:var(--primary-dark)}
+  .in:focus{outline:2px solid var(--accent-sea-green);outline-offset:1px;border-color:transparent}
+  .in::placeholder{color:var(--secondary-light-alt)}
+  textarea.in{min-height:160px;resize:vertical}
+  select.in{appearance:none;-webkit-appearance:none;padding-right:38px;cursor:pointer;
+    background-image:linear-gradient(45deg,transparent 50%,var(--secondary-lighter) 50%),linear-gradient(135deg,var(--secondary-lighter) 50%,transparent 50%);
+    background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  select.in option{color:initial}
+  .two{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .send{width:100%;margin-top:4px}
+  .send[disabled]{opacity:.55;cursor:progress}
+  .note{margin:10px 0 0;color:var(--secondary-light-alt);font:400 13px/1.6 roboto-regular,sans-serif}
+  
+  .status{margin:16px 0 0;padding:14px 16px;border-radius:8px;background:var(--card);
+          border:1px solid var(--primary-lighter-alt);border-left:4px solid var(--accent-sea-green)}
+  .status[hidden]{display:none}
+  .status h3{margin:0 0 4px;color:var(--accent-sea-green)}
+  .status p{margin:0}
+  .status.is-error{border-left-color:var(--accent-maroon)}
+  .status.is-error h3{color:var(--accent-maroon)}
+  .field.is-missing .in{border-color:var(--accent-maroon)}
+  .missing{display:none;margin:6px 0 0;color:var(--accent-maroon);font:500 13px/1.4 roboto-regular,sans-serif}
+  .field.is-missing .missing{display:block}
+  .footer_mail{margin:0 0 6px;color:var(--secondary-lighter);font:400 15px/1.6 roboto-regular,sans-serif;overflow-wrap:anywhere}
+  .footer_mail a{color:var(--ink-strong);font-family:roboto-medium,sans-serif;text-underline-offset:3px}
+  .spam_note{display:block;margin:6px 0 0;color:var(--secondary-light-alt);font:400 13px/1.4 roboto-regular,sans-serif}
+</style>
+<script src="/visits.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Site">
+  <span class="brand_row"><span class="brand"><a href="/">Limelight</a></span></span>
+  <span class="nav_right">
+    <span class="nav_links">
+      <a class="ll-btn" href="/learn">Limelight Learn</a>
+      <a class="ll-btn" href="/lab">Lighting</a>
+      <a class="ll-btn" href="/for-teachers">For teachers</a>
+    </span>
+    <span data-theme-chip></span>
+  </span>
+</nav>
+
+<header>
+  <p class="kicker">Contact</p>
+  <h1>Write to us.</h1>
+  <p class="lede">A question, a glitch, an idea for the next version, or a class that wants to use it. A person reads every message.</p>
+</header>
+
+<main>
+<section aria-labelledby="form_h">
+  <h2 id="form_h" class="sr_only">Send a message</h2>
+  <form id="contact" novalidate>
+    <label class="field" id="f_reason">
+      <span class="field_l">Why are you contacting?</span>
+      <select class="in" name="reason" required>
+        <option value="" selected disabled>Choose one</option>
+        <option value="feature">Feature request</option>
+        <option value="glitch">Glitch / bug</option>
+        <option value="question">Question</option>
+        <option value="teachers">For teachers / schools</option>
+        <option value="press">Press</option>
+        <option value="other">Something else</option>
+      </select>
+      <span class="missing">Pick the one that fits best.</span>
+    </label>
+    <div class="two">
+      <label class="field">
+        <span class="field_l">Name <small>optional</small></span>
+        <input class="in" name="name" type="text" autocomplete="name" maxlength="100">
+      </label>
+      <label class="field">
+        <span class="field_l">Email <small>optional, for a reply</small></span>
+        <input class="in" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com">
+        <span class="missing">That doesn't look like an email address.</span>
+        <span class="spam_note">Heads-up: our reply will probably land in your spam or junk folder, so check there.</span>
+      </label>
+    </div>
+    <label class="field" id="f_message">
+      <span class="field_l">Message</span>
+      <textarea class="in" name="message" rows="7" maxlength="20000" required placeholder="What would you like to tell us?"></textarea>
+      <span class="missing">Write a message first.</span>
+    </label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="ll-btn ll-btn-lg is-on send" type="submit">Send message</button>
+    <p class="note">Sends what you typed here and nothing else. Leave the email blank and we can't write back.</p>
+    <div class="status" id="status" role="status" aria-live="polite" hidden>
+      <h3 id="status_h"></h3>
+      <p id="status_p"></p>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer>
+  
+  <p class="footer_mail">Rather write an email? <a href="mailto:support@limelight.show">support@limelight.show</a></p>
+  <p><a href="/">Limelight</a> &middot; <a href="/lab">Open the tool</a> &middot; <a href="/for-teachers/">For teachers</a> &middot; <a href="/legal/">Terms, privacy and credits</a></p>
+</footer>
+</div>
+<script src="/contact/contact.js"></script>
+
+<script src="/review/drawer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+{
+  "name": "Welcome",
+  "bpm": 120,
+  "fixtures": [
+    {
+      "id": 0,
+      "model": "mac-aura",
+      "category": "Moving Head",
+      "manufacturer": "martin",
+      "name": "Light",
+      "universe": 0,
+      "chStart": 1,
+      "mode": "Standard",
+      "position": {
+        "x": -6,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 1,
+      "model": "mac-aura",
+      "category": "Moving Head",
+      "manufacturer": "martin",
+      "name": "Light",
+      "universe": 0,
+      "chStart": 15,
+      "mode": "Standard",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 2,
+      "model": "mac-aura",
+      "category": "Moving Head",
+      "manufacturer": "martin",
+      "name": "Light",
+      "universe": 0,
+      "chStart": 29,
+      "mode": "Standard",
+      "position": {
+        "x": 6,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": {
+        "x": 179,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "universes": [
+    {
+      "id": 0,
+      "name": "Universe 1",
+      "color": "#4dd6c4",
+      "fixtures": [
+        {
+          "id": 0
+        },
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ]
+    }
+  ],
+  "groups": [],
+  "visualizer": {
+    "globalFoggingState": 1,
+    "globalFoggingDensity": 20,
+    "globalFoggingTurbulences": 50,
+    "globalBrightness": 60,
+    "autoRotate": false
+  },
+  "selectedOutputs": [],
+  "lightlab": {
+    "cues": [
+      {
+        "id": "welcome-1",
+        "name": "Warm wash",
+        "number": 1,
+        "fadeIn": 0,
+        "snapshot": {
+          "1": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              190,
+              110
+            ]
+          },
+          "2": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              190,
+              110
+            ]
+          },
+          "3": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              190,
+              110
+            ]
+          }
+        }
+      },
+      {
+        "id": "welcome-2",
+        "name": "Cool wash",
+        "number": 2,
+        "fadeIn": 2,
+        "snapshot": {
+          "1": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              200,
+              255
+            ]
+          },
+          "2": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              200,
+              255
+            ]
+          },
+          "3": {
+            "intensity": 216,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              200,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "id": "welcome-3",
+        "name": "Center special",
+        "number": 3,
+        "fadeIn": 2,
+        "snapshot": {
+          "1": {
+            "intensity": 45,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              190,
+              110
+            ]
+          },
+          "2": {
+            "intensity": 255,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 200,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              240,
+              200
+            ]
+          },
+          "3": {
+            "intensity": 45,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              190,
+              110
+            ]
+          }
+        }
+      },
+      {
+        "id": "welcome-4",
+        "name": "Sunset",
+        "number": 4,
+        "fadeIn": 3,
+        "snapshot": {
+          "1": {
+            "intensity": 235,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              120,
+              40
+            ]
+          },
+          "2": {
+            "intensity": 200,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              255,
+              80,
+              120
+            ]
+          },
+          "3": {
+            "intensity": 235,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              210,
+              70,
+              255
+            ]
+          }
+        }
+      },
+      {
+        "id": "welcome-5",
+        "name": "Moonlight",
+        "number": 5,
+        "fadeIn": 3,
+        "snapshot": {
+          "1": {
+            "intensity": 120,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              180,
+              255
+            ]
+          },
+          "2": {
+            "intensity": 120,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              180,
+              255
+            ]
+          },
+          "3": {
+            "intensity": 120,
+            "pan": 128,
+            "tilt": 128,
+            "zoom": 128,
+            "gobo": 0,
+            "goboEdge": 0,
+            "goboSpin": 0,
+            "color": [
+              150,
+              180,
+              255
+            ]
+          }
+        }
+      }
+    ],
+    "stage": {
+      "type": "proscenium",
+      "size": "medium",
+      "ref": {
+        "person": false,
+        "blocks": [],
+        "people": [],
+        "walls": [],
+        "props": []
+      }
+    }
+  }
+}
