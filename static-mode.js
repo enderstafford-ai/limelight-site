@@ -14,10 +14,33 @@
  *
  * When the site has its server again, remove the <script> tag (added by
  * scripts/static-pages.mjs) and nothing else changes.
+ *
+ * FALLBACK MODE (Cloudflare, the tag carries data-fallback): the server IS
+ * there, so everything goes to it as normal. Only when the beta form or a
+ * feedback form gets no answer (offline server, used-up free plan, an error)
+ * does the email box above open instead, so a sign-up or a message is never
+ * lost. Visit notes and pictures just fail quietly.
+ *
+ * SERVER ADDRESS (data-api="https://api.limelight.show"): the pages are on
+ * GitHub Pages and the server is on Cloudflare, so every /api/... call the
+ * site makes (fetch and sendBeacon) is sent to that address instead. This
+ * attribute, written by scripts/static-pages.mjs, is the ONE place it is set.
  */
 (function () {
   'use strict';
   var TO = 'support@limelight.show';
+  var me = document.currentScript;
+  var FALLBACK = !!(me && me.hasAttribute('data-fallback'));
+  var API = String((me && me.getAttribute('data-api')) || '').replace(/\/+$/, '');
+  /** The same /api/... call, sent to the server's own address. */
+  function toServer(input) {
+    if (!API) return input;
+    try {
+      var u = new URL(typeof input === 'string' ? input : input.url, location.href);
+      var to = API + u.pathname + u.search;
+      return typeof input === 'string' ? to : new Request(to, input);
+    } catch (e) { return input; }
+  }
   var realFetch = window.fetch ? window.fetch.bind(window) : null;
   var realBeacon = navigator.sendBeacon ? navigator.sendBeacon.bind(navigator) : null;
 
@@ -129,14 +152,23 @@
       var api = apiName(input);
       if (!api) return realFetch(input, init);
       var method = String((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      var form = (api === 'beta' || api === 'feedback') && method === 'POST';
+      if (FALLBACK) {
+        if (!form) return realFetch(toServer(input), init);
+        var data = parse(init && init.body);
+        return realFetch(toServer(input), init).then(function (res) {
+          // 429 (too many) and 400 (form not filled) are real answers the page explains itself.
+          return (res.status >= 500 || res.status === 404 || res.status === 405 || res.status === 403) ? ask(api, data) : res;
+        }, function () { return ask(api, data); });
+      }
       if (api === 'shot') return Promise.resolve(json(200, { ok: false }));
-      if ((api === 'beta' || api === 'feedback') && method === 'POST') return ask(api, parse(init && init.body));
+      if (form) return ask(api, parse(init && init.body));
       return Promise.resolve(json(200, { ok: true, off: true }));
     };
   }
   if (realBeacon) {
     navigator.sendBeacon = function (url, data) {
-      if (apiName(url)) return true;
+      if (apiName(url)) return FALLBACK ? realBeacon(toServer(url), data) : true;
       return realBeacon(url, data);
     };
   }
