@@ -1,0 +1,51 @@
+# Watches limelight.show every 15 minutes from GitHub (outside Cloudflare).
+# If the site, the Lab, Learn, the server parts or email settings look broken twice in a row,
+# it emails Ender through the "Limelight Alerts" Google script. One email per problem, not every 15 minutes.
+name: Watch limelight.show
+on:
+  schedule: [{ cron: "*/15 * * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: read, actions: read }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the site
+        id: check
+        run: |
+          check() {
+            p=""
+            for path in / /lab /learn/start/2 /beta /contact; do
+              c=$(curl -s -o /tmp/b -w "%{http_code}" -m 20 "https://limelight.show$path" || echo 000)
+              [ "$c" = 200 ] || p="$p $path=$c"
+            done
+            grep -qi "limelight" /tmp/b || p="$p contact-page-empty"
+            a=$(curl -s -o /dev/null -w "%{http_code}" -m 20 "https://limelight.show/api/visits" || echo 000)
+            [ "$a" = 401 ] || p="$p server-parts=$a"
+            dig +short MX limelight.show | grep -q mx.cloudflare.net || p="$p email-settings-missing"
+            echo "$p"
+          }
+          p=$(check); if [ -n "$p" ]; then sleep 60; p=$(check); fi
+          echo "problems=$p" >> "$GITHUB_OUTPUT"
+          echo "Problems:${p:- none}"
+      - name: Was it already broken last time?
+        id: prev
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          last=$(gh run list -R "$GITHUB_REPOSITORY" -w watch.yml -s completed -L 1 --json conclusion -q '.[0].conclusion' || echo "")
+          echo "last=$last" >> "$GITHUB_OUTPUT"
+      - name: Email Ender
+        if: steps.check.outputs.problems != '' && steps.prev.outputs.last != 'failure'
+        env: { HOOK: "${{ secrets.ALERT_WEBHOOK }}", P: "${{ steps.check.outputs.problems }}" }
+        run: |
+          body=$(jq -n --arg p "$P" '{report:{subject:"limelight.show has a problem",body:("The 15-minute check found:" + $p + "\n\nIt checked twice, a minute apart. Open limelight.show to see, and tell Claude what this email says.\n\nYou will get one more email when it is fixed."),replyTo:""}}')
+          curl -sL -m 30 -H "Content-Type: application/json" -d "$body" "$HOOK"
+      - name: Email Ender that it is fixed
+        if: steps.check.outputs.problems == '' && steps.prev.outputs.last == 'failure'
+        env: { HOOK: "${{ secrets.ALERT_WEBHOOK }}" }
+        run: |
+          curl -sL -m 30 -H "Content-Type: application/json" -d '{"report":{"subject":"limelight.show is working again","body":"The 15-minute check passed again. Nothing to do.","replyTo":""}}' "$HOOK"
+      - name: Mark this run
+        if: steps.check.outputs.problems != ''
+        run: exit 1
